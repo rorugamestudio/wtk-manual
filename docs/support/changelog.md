@@ -40,6 +40,8 @@ What changed in each World Toolkit release, newest first.
 - **Preselection Glow**: the highlighted vertex or edge glows into the faces it belongs to, so a split copy glows on its own face and a shared one on all of them. Its color and size are in the Modelling Settings. See [Preselection Glow](../modelling/settings.md#preselection-glow)
 - **Vertex Hitbox** and **Edge Hitbox** in the Modelling Settings (**Misc**): how far from the cursor a vertex or an edge is highlighted and selected, the same distance for both. See [Misc](../modelling/settings.md#misc)
 - ++m++ in the Scene view enters **WTK: Editable Mesh** when an editable mesh is selected, in the component mode used last; without one it does nothing, and while a Particle System is selected it's left to Unity's particle playback. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Editing in the Scene view](../modelling/index.md#editing-in-the-scene-view)
+- While you drag UV vertices or edges with the handles in the Scene view, the UV tile stretches and skews with the texture on the faces as you drag, instead of moving as a whole and taking its new shape when you let go. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
+- The Scene view's UV tile follows UV View drags without slowing them down on large meshes
 
 ### :wtk-roads: Roads
 
