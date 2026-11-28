@@ -106,7 +106,7 @@ Some buttons of the **UV** tab move the tile to show what they did, and the pivo
 A short red shaft along U, a green one along V and a small yellow quad centered on the tile's bottom left corner, where U and V start, show which way the texture runs.
 
 **Quick Rotate**
-:   **Rotate Left** and **Rotate Right** turn the selection by **Angle** (90 degrees by default).
+:   **Rotate Left** and **Rotate Right** turn the selection by **Angle** (90 degrees by default). **Straighten Islands**, at the end of the card, rotates each island so it lines up with the U or V axis.
 
 **Flip**
 :   In the card below **Quick Rotate**: **Flip U** and **Flip V** mirror the selection across its own bounds, and **Unflip Islands** fixes islands that ended up mirrored, flipping each one back in U when most of its faces are mirrored.
@@ -152,8 +152,7 @@ UV seams are drawn in the Scene view while the **UV** tab is active, as dashed l
 **Strip U** / **Strip V**
 :   Lays the selected faces out as one horizontal or vertical strip. Useful for trims, pipes and road-like textures. A selection of quads is laid out as a grid. A single row of faces with triangles or n-gons in it, however it's triangulated (fans, an odd number of triangles), is laid out along its two long borders: each border becomes a straight line, with its vertices spaced by their distance along it, and both are stretched to the same length. A row closed into a ring opens along one edge. Other selections with triangles or n-gons, such as a whole fan or a patch, are unfolded as they are.
 
-**Straighten Islands**
-:   Rotates each island so it lines up with the U or V axis.
+To line islands up with the U or V axis, see **Straighten Islands** in the [**Quick Rotate**](#the-uv-pivot-in-the-scene-view) card.
 
 **Gridify**
 :   In the **Gridify Islands** card: lines up rows and columns of UVs into a clean grid. **U Tolerance** and **V Tolerance** set how far from horizontal or vertical an edge can be and still count as part of a row or column.
