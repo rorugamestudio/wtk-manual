@@ -111,6 +111,8 @@ Cuts new edges across faces by hand.
 - Press ++enter++ or **right-click** to apply the cut.
 - ++backspace++ removes the last point, ++esc++ cancels.
 
+A cut that stops inside a face leaves loose edges embedded in that face. A later cut can start or end on their inner vertex (with vertex snapping), going through it rather than beside it. As soon as the embedded edges and the new cut together run from one side of the face to another, the face splits along them; parts that still stop inside it stay loose. [Connect](#connect-options) can link such a vertex to the face's corners too. Other tools that rebuild the mesh keep these edges embedded in their face.
+
 **Selected Only**
 :   Only cuts the selected edges or faces.
 
@@ -193,6 +195,8 @@ Clicking one of these buttons applies it right away with the current amount; its
 | :wtk-modify-join-edges: **Join Edges** | Welds two open edge chains with the same number of edges. |
 
 ### :wtk-modify-connect: Connect options
+
+In vertex mode, Connect joins two selected vertices of the same face with an edge across it. One of them can also be a loose vertex embedded in the face (the inner end of a [Knife](#knife) cut that stopped inside it), joined to a corner of that face or to another embedded vertex: when the new edge completes a chain of embedded edges from one side of the face to another, the face splits along the chain; otherwise the edge stays loose inside the face.
 
 In edge mode, Connect cuts every face that has two selected edges, from one edge to the other. Its **...** button shows these options in the Scene view, with a preview; the **Connect** button itself applies them right away.
 
