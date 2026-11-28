@@ -91,6 +91,9 @@ The **UV** tab has pivot modes of its own, which the Scene view's **Tool Setting
 **Individual Origins**
 :   Gives each selected UV island its own tile, the texture tile under the island's center, and its own pivot at **Pivot Alignment On Tile**. **Rotate** and **Scale** turn and scale every island around its own pivot, and the Scene view draws one tile per island; the handle stays on the pivot of the **Origin**. With **Origin** set to **Custom**, the tiles stay centered on their islands, not on the custom pivot: **Individual Origins** shows an asterisk, and its tooltip says why.
 
+**Texture Grid**
+:   Draws the texture's tiles over the selected faces, dashed and fainter than the UV tile, so you can see where each tile of the texture lands on them. It follows the UVs as you edit them. Off by default.
+
 **Orient**
 :   **Global**: Unity's own **Move**, **Rotate** and **Scale** handles, along the world axes.
 :   **UV**: a 2D gizmo along the tile's edges, even when the texture skews the tile into a rhombus: **Move** has an X and a Y arrow and a 2-axis square between them, **Rotate** turns around the tile's normal, and **Scale** stretches along X and Y. The **Rect** tool frames the selection along the tile's edges too.

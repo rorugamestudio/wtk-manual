@@ -47,6 +47,7 @@ What changed in each World Toolkit release, newest first.
 - Setting a custom UV pivot by hand puts the UV tile on the texture tile under the pivot and sets **Pivot Alignment On Tile** to where the pivot is on that tile, so the pivot stays where you put it
 - The **UV** tab has no **Auto Update Custom**: the custom pivot and **Custom Orient** always follow the UVs there. The asterisk that warns about **Individual Origins** with **Origin** **Custom** is now on the **Individual Origins** toggle
 - **Align UVs To 3D**, **Align Elements**, **Normalize**, **Pack**, **Gridify**, **Paste World Scale** and **Match World Size** move the Scene view's UV tile to the tile they produced, and the pivot with it, so the tile shows what they did. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
+- **Texture Grid**, in the **UV** tab's **Pivot Position** card and the Scene view's **Pivot Position** overlay, draws the texture's tiles over the selected faces. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 
 ### :wtk-roads: Roads
 

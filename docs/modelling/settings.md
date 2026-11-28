@@ -35,7 +35,7 @@ Each row (**Vertex**, **Edge**, **Face**) can turn every column on or off. **Occ
 |---|---|
 | **Selected Faces — Topology** / **Selected Faces — UV** | Selected faces in the Scene view. The alpha sets the transparency or the dither coverage, depending on the fill type. While you edit UVs, the centers of selected faces take the UV color too. |
 | **Backfaced Faces** | The fill of faces turned away from the camera, drawn in face mode while the **Face** row's backface column is on. The alpha sets their transparency; **Backface Opacity** doesn't change it. |
-| **UV Tile** | The outline of the UV tile drawn in the Scene view. |
+| **UV Tile** | The outline of the UV tile drawn in the Scene view, also used, fainter, by the **Texture Grid**. |
 | **Preview New Faces** | Faces created or rebuilt by a tool's preview. |
 | **UV Seams** | The UV seams in the Scene view, while the **UV** tab is active. |
 | **Selectable Vertices**, **Selectable Edges**, **Selectable Faces** | Unselected components you can pick. |
