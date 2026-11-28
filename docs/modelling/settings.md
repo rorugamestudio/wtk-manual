@@ -40,7 +40,7 @@ Each row (**Vertex**, **Edge**, **Face**) can turn every column on or off. **Occ
 | **UV Seams** | The UV seams in the Scene view, while the **UV** tab is active. |
 | **Selectable Vertices**, **Selectable Edges**, **Selectable Faces** | Unselected components you can pick. |
 | **Inactive Vertices**, **Inactive Edges**, **Inactive Faces** | Components outside their own component mode, with their opacity: vertices in edge and face modes, edges in vertex and face modes, face centers in vertex and edge modes. Vertices without faces keep the **Loose Vertices** color. |
-| **Loose Vertices** | Vertices that don't belong to any face, and their crosses. |
+| **Loose Vertices** | Vertices that don't belong to any face, and their crosses. A vertex embedded in a face by a Knife cut that stopped inside it belongs to that face and takes the usual vertex colors. |
 | **Selected Object Wireframe**, **Editable Primitive Wireframe**, **Boolean Stack Wireframe** | The wireframe of selected Editable Meshes, Editable Primitives and Boolean Stacks while you're outside the editing context. |
 
 ## :lucide-ruler: Components Sizes
@@ -83,7 +83,7 @@ The snapping options, in two groups: **Scene View** and **UV View**. They're the
 ## :lucide-app-window: Scene View Overlays
 
 **Show Mesh Stats**
-:   Shows the World Toolkit **Mesh Stats** overlay in the Scene view: counts of editable meshes, vertices, edges, faces, triangles, UV corners and UV nodes (total, selected and hidden), and of non-manifold and loose components.
+:   Shows the World Toolkit **Mesh Stats** overlay in the Scene view: counts of editable meshes, vertices, edges, faces, triangles, UV corners and UV nodes (total, selected and hidden), and of non-manifold, malformed and loose components. **Malformed** counts the edges embedded in a face without splitting it, like those of a Knife cut that stopped inside it; they count among the edges too, not as loose.
 
 **Show Performance Stats**
 :   Shows the **Performance Stats** overlay: the frame rate (**FPS** and its **1%** low) and the CPU and GPU frame times.

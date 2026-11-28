@@ -129,7 +129,7 @@ Selects components by their properties:
 | **Unselected** | Everything currently not selected. |
 | **Manifold** | Components that are part of a closed, clean surface. |
 | **Non-Man.** | Non-manifold components, often the source of shading or export problems. |
-| **Loose** | Vertices and edges that don't belong to any face. |
+| **Loose** | Vertices and edges that don't belong to any face. Edges embedded in a face by a Knife cut that stopped inside it, and their inner vertices, belong to that face and aren't selected. |
 | **Boundary** | Components on an open border of the mesh. |
 | **Interior** | Components that aren't on a border. |
 
