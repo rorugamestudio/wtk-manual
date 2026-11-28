@@ -53,6 +53,7 @@ What changed in each World Toolkit release, newest first.
 - **Texture Grid**, in the **UV** tab's **Pivot Position** card and the Scene view's **Pivot Position** overlay, draws the texture's tiles over the selected faces. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 - **Strip U** and **Strip V** work on triangulated strips: two selected triangles that share an edge are laid out as the quad they make, so the strip comes out straight, with every segment a rectangle. See [Layout tools](../modelling/uvs.md#layout-tools)
 - **Flip U** and **Flip V** moved from the **Align Elements** card to a **Flip** card of their own, below **Quick Rotate**, with **Unflip Islands** after them. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
+- Drag a texture from the Project window onto the selected faces in face mode to give them a new material with that texture: it's saved next to the texture, made with the **Texture Drop Shader** of the Modelling Settings (**Misc**; the render pipeline's default shader when empty), and the Scene view previews it with *Assign new material with (texture) to selection* by the cursor, like a dragged material. See [Materials](../modelling/editing-tools.md#materials)
 
 ### :wtk-roads: Roads
 
