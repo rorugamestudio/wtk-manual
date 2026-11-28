@@ -129,6 +129,8 @@ Press ++shift+v++ to turn snapping on or off. The :wtk-snap: **Snapping** overla
 
 Most modes have a **Tolerance**: how close the cursor has to get before that target catches it. The UV View has fewer modes: the UV grid, vertices, edges, and edge and face centers.
 
+When several copies of a vertex or edge sit on the same spot (split corners, faces that keep their own vertices, the corner of an object resting on another, a long edge over shorter ones at a T-junction), the snap takes the one that belongs to the face under the cursor, as [selecting](selection.md#selecting) does. The faces of the vertex or edge it snaps to glow like a highlighted one's, with the [Preselection Glow](settings.md#preselection-glow) settings, so you can see which copy it took. This applies to every tool that snaps to vertices and edges, the Knife included.
+
 While you drag one arrow of the **Move** handle, snapping only moves the selection along that arrow's axis; a plane handle snaps along its two axes.
 
 ### :lucide-arrow-down-to-dot: Projected snaps
