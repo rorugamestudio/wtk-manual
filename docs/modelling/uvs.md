@@ -101,7 +101,7 @@ The **UV** tab has pivot modes of its own, which the Scene view's **Tool Setting
 
 The tile always sits on the UVs it stands for: dragging a handle, the UV View, the buttons of the **UV** tab and undo move the tile and the pivot along with the UVs. Dragging vertices or edges stretches the texture on their faces, and the tile takes that shape as you drag, not only when you let go. Rotating and scaling work around the pivot, which keeps its point of the tile. The tile stays on the texture tile it started on, whatever the **Origin**, until the face it lies on leaves the selection (selecting more faces doesn't move it) or you press **Reset** in **Pivot Position** or **Pivot Rotation**; then it starts over by the **Origin**. With **Origin** set to **Custom**, the custom pivot always goes with the UVs, and so does **Custom Orient** when you rotate: the **UV** tab has no **Auto Update Custom**.
 
-Some buttons of the **UV** tab move the tile to show what they did, and the pivot goes with it, at **Pivot Alignment On Tile**: **Align UVs To 3D** puts it on the tile it lined up, **Align Elements** on the tile holding the point it aligned to, **Normalize** and **Pack** on the tile they filled, and **Gridify**, **Paste World Scale** and **Match World Size** on the texture tile under the pivot. Undo puts it back.
+Some buttons of the **UV** tab move the tile to show what they did, and the pivot goes with it, at **Pivot Alignment On Tile**: **Align UVs To 3D** puts it on the tile it lined up, **Align Elements** on the tile holding the point it aligned to, **Normalize**, **Path U**, **Path V** and **Pack** on the tile they filled, and **Gridify**, **Paste World Scale** and **Match World Size** on the texture tile under the pivot. Undo puts it back.
 
 A short red shaft along U, a green one along V and a small yellow quad centered on the tile's bottom left corner, where U and V start, show which way the texture runs.
 
@@ -141,13 +141,16 @@ UV seams are drawn in the Scene view while the **UV** tab is active, as dashed l
 :   **World units / tile U** and **World units / tile V** set how much of the world one texture tile covers. **Copy World Scale** reads these values from the selection, and **Paste World Scale** scales the selection to them. Copy from one mesh and paste on another to give both the same texture density. **Match World Size**, at the end of the card, scales islands so that their texture density matches their real size in the scene.
 
 **Unfold**
-:   Flattens the selected UVs while keeping seams and leaving unselected UVs where they are.
+:   Flattens the selected UVs while keeping seams and leaving unselected UVs where they are. It opens the **Unfolding** card, above **Strip U** / **Strip V** and **Path U** / **Path V**.
 
 **Pack**
 :   Arranges whole islands inside the texture area without changing their proportions. In the **Pack UV Islands** card, **Start** and **End** (U and V) set the area to pack into, and **Padding** the space around islands and along the area's border, in UV units.
 
 **Strip U** / **Strip V**
 :   Lays the selected faces out as one horizontal or vertical strip. Useful for trims, pipes and road-like textures. A selection of quads is laid out as a grid. A single row of faces with triangles or n-gons in it, however it's triangulated (fans, an odd number of triangles), is laid out along its two long borders: each border becomes a straight line, with its vertices spaced by their distance along it, and both are stretched to the same length. A row closed into a ring opens along one edge. A strip of several rows is laid out as a rectangle: its two long sides straight along the strip, its ends straight across, and the vertices inside placed the way **Unfold** places them. Other selections with triangles or n-gons, such as a whole fan, a ring of several rows or faces that branch off, are unfolded as they are.
+
+**Path U** / **Path V**
+:   **Strip U** followed by **Normalize V** (**Strip V** followed by **Normalize U**) in one step, for paths, roads and trims that use the whole height (or width) of the texture. Each group of selected faces that shares no edge with the others is fitted on its own: every group gets the full 0–1 range across the strip, starting at zero, and keeps its proportions along it. Running **Strip** and **Normalize** by hand on several groups fits them all together instead.
 
 To line islands up with the U or V axis, see **Straighten Islands** in the [**Quick Rotate**](#the-uv-pivot-in-the-scene-view) card.
 
