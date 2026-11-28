@@ -108,6 +108,9 @@ A short red shaft along U, a green one along V and a small yellow quad centered 
 **Quick Rotate**
 :   **Rotate Left** and **Rotate Right** turn the selection by **Angle** (90 degrees by default).
 
+**Flip**
+:   In the card below **Quick Rotate**: **Flip U** and **Flip V** mirror the selection across its own bounds, and **Unflip Islands** fixes islands that ended up mirrored, flipping each one back in U when most of its faces are mirrored.
+
 !!! tip "Repeat it"
     Press ++enter++ in the UV View, or in the Scene view while editing UVs, to repeat the last UV action on the current selection: a UV tool, or a move, rotation, scale or rect drag. See [Repeating the last action](editing-tools.md#repeating-the-last-action).
 
@@ -125,8 +128,7 @@ A short red shaft along U, a green one along V and a small yellow quad centered 
 **Join Faces**
 :   Moves the selected islands to their matching shared edges and sews them.
 
-**Unflip Islands**
-:   Fixes islands that ended up mirrored.
+To fix islands that ended up mirrored, see **Unflip Islands** in the [**Flip**](#the-uv-pivot-in-the-scene-view) card.
 
 UV seams are drawn in the Scene view while the **UV** tab is active, as dashed lines unless you change their **Edge Draw Mode** in the [Modelling settings](settings.md#components-visibility).
 
@@ -162,7 +164,6 @@ The aligning tools are cards at the end of the **Modify** section of the **UV** 
 
 The **Align Elements** card lines up the selected UVs:
 
-- **Flip U** and **Flip V** mirror the selection across its own bounds.
 - The grid of arrow buttons aligns the selected elements to the left, center or right, and to the top, middle or bottom of the selection. The buttons on each side of the center dot center the selection on U only or on V only.
 - **Auto Separate Islands** first makes the selection an island of its own wherever it still shares UVs with faces outside it, then moves only the selection, so the faces around it stay where they are. A selection that already is its own island is left as it is. While it's on, **Move Connected Islands** is turned off.
 - **Move Connected Islands** moves every island the selection touches as one piece instead of moving only the selected elements.

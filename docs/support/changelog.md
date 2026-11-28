@@ -52,6 +52,7 @@ What changed in each World Toolkit release, newest first.
 - **Align UVs To 3D**, **Align Elements**, **Normalize**, **Pack**, **Gridify**, **Paste World Scale** and **Match World Size** move the Scene view's UV tile to the tile they produced, and the pivot with it, so the tile shows what they did. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 - **Texture Grid**, in the **UV** tab's **Pivot Position** card and the Scene view's **Pivot Position** overlay, draws the texture's tiles over the selected faces. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 - **Strip U** and **Strip V** work on triangulated strips: two selected triangles that share an edge are laid out as the quad they make, so the strip comes out straight, with every segment a rectangle. See [Layout tools](../modelling/uvs.md#layout-tools)
+- **Flip U** and **Flip V** moved from the **Align Elements** card to a **Flip** card of their own, below **Quick Rotate**, with **Unflip Islands** after them. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 
 ### :wtk-roads: Roads
 
