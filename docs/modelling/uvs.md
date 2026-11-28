@@ -150,7 +150,7 @@ UV seams are drawn in the Scene view while the **UV** tab is active, as dashed l
 :   Arranges whole islands inside the texture area without changing their proportions. In the **Pack UV Islands** card, **Start** and **End** (U and V) set the area to pack into, and **Padding** the space around islands and along the area's border, in UV units.
 
 **Strip U** / **Strip V**
-:   Lays the selected faces out as one horizontal or vertical strip. Useful for trims, pipes and road-like textures. Two selected triangles that share an edge are laid out as the quad they make (the same pairs [**Tris to Quads**](editing-tools.md#modify) would join), so a triangulated strip comes out as straight as one made of quads, without changing the mesh.
+:   Lays the selected faces out as one horizontal or vertical strip. Useful for trims, pipes and road-like textures. A selection of quads is laid out as a grid. A single row of faces with triangles or n-gons in it, however it's triangulated (fans, an odd number of triangles), is laid out along its two long borders: each border becomes a straight line, with its vertices spaced by their distance along it, and both are stretched to the same length. A row closed into a ring opens along one edge. Other selections with triangles or n-gons, such as a whole fan or a patch, are unfolded as they are.
 
 **Straighten Islands**
 :   Rotates each island so it lines up with the U or V axis.
