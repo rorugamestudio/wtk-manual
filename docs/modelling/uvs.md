@@ -137,11 +137,8 @@ UV seams are drawn in the Scene view while the **UV** tab is active, as dashed l
 **Normalize**
 :   Fits the selection into the 0–1 texture square. With **Preserve Aspect** off, it stretches to fill the whole square. **U** and **V** next to it fit only the width or only the height to 0–1, keeping the proportions and starting at zero.
 
-**Match World Size**
-:   Scales islands so that their texture density matches their real size in the scene.
-
 **World Scale**
-:   **World units / tile U** and **World units / tile V** set how much of the world one texture tile covers. **Copy World Scale** reads these values from the selection, and **Paste World Scale** scales the selection to them. Copy from one mesh and paste on another to give both the same texture density.
+:   **World units / tile U** and **World units / tile V** set how much of the world one texture tile covers. **Copy World Scale** reads these values from the selection, and **Paste World Scale** scales the selection to them. Copy from one mesh and paste on another to give both the same texture density. **Match World Size**, at the end of the card, scales islands so that their texture density matches their real size in the scene.
 
 **Unfold**
 :   Flattens the selected UVs while keeping seams and leaving unselected UVs where they are.
