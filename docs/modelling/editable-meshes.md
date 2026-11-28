@@ -89,6 +89,8 @@ When you create a prefab asset from objects whose Editable Meshes store their da
 !!! info "When `.emesh` files are written"
     Edits to a mesh that uses an `.emesh` asset are written to the file when you save the scene. Applying a prefab instance's overrides also writes them first, so the prefab's **Mesh Filter** keeps using the mesh imported from the `.emesh` file.
 
+    Selecting vertices, edges, faces or UVs of such a mesh doesn't mark the scene as modified: the selection is kept in the `.emesh` asset and written with the next scene save. A mesh that stores its data in the component keeps its selection in the scene, so selecting still marks the scene as modified.
+
 ## :wtk-component-editable-mesh: EditableMesh Outliner
 
 The **EditableMesh Outliner** lists every Editable Mesh of the open scenes in one table, to see where each one keeps its data and what needs attention. Open it from **Window > World Toolkit > EditableMesh Outliner**, or with **Open Outliner** under [Scene Meshes](settings.md#scene-meshes) in the Modelling settings.
