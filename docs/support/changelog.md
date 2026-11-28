@@ -39,7 +39,7 @@ What changed in each World Toolkit release, newest first.
 - Copies of a vertex or edge on the same spot (split corners, the corner of an object resting on another, a long edge over shorter ones at a T-junction) are told apart by the face under the cursor: hovering the spot from inside a face picks the one that belongs to it, for the highlight and the click alike, also across selected objects. See [Selection](../modelling/selection.md#selecting)
 - **Preselection Glow**: the highlighted vertex or edge glows into the faces it belongs to, so a split copy glows on its own face and a shared one on all of them. Its color and size are in the Modelling Settings. See [Preselection Glow](../modelling/settings.md#preselection-glow)
 - **Vertex Hitbox** and **Edge Hitbox** in the Modelling Settings (**Misc**): how far from the cursor a vertex or an edge is highlighted and selected, the same distance for both. See [Misc](../modelling/settings.md#misc)
-- ++m++ in the Scene view enters **WTK: Editable Mesh** when an editable mesh is selected, in the component mode used last; without one it does nothing. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Editing in the Scene view](../modelling/index.md#editing-in-the-scene-view)
+- ++m++ in the Scene view enters **WTK: Editable Mesh** when an editable mesh is selected, in the component mode used last; without one it does nothing, and while a Particle System is selected it's left to Unity's particle playback. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Editing in the Scene view](../modelling/index.md#editing-in-the-scene-view)
 
 ### :wtk-roads: Roads
 
@@ -71,7 +71,7 @@ What changed in each World Toolkit release, newest first.
 - New splines, roads, stamp outlines and building footprints are drawn with :wtk-new-splines: **Create Splines** on the Splines Edit toolbar, in place of ++shift++-click. Creation stays on for the next spline; ++esc++ with nothing being drawn turns it off, and ++enter++ finishes a spline like a right-click. The **New Splines** panel only shows while creation is on. See [Drawing splines](../splines/spline-container.md#drawing-splines)
 - The selected objects' splines, and their children's, are always drawn, even outside spline editing. **Always Show Splines** is now **Always Show All Splines**, also in the Spline Settings
 - **Show Splines Toolbar Outside Context** keeps the Splines Edit toolbar in the Scene view outside spline editing. See [Splines Edit toolbar](../splines/index.md#splines-edit-toolbar)
-- ++n++ in the Scene view enters spline editing (**WTK: Splines**) whatever is selected, as picking it in Unity's tool context menu does. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Where to edit splines](../splines/index.md#where-to-edit-splines)
+- ++n++ in the Scene view enters spline editing (**WTK: Splines**) whatever is selected (except a Particle System, whose playback keeps ++n++), as picking it in Unity's tool context menu does. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Where to edit splines](../splines/index.md#where-to-edit-splines)
 
 ### :lucide-bug: Bug fixes
 

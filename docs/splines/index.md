@@ -14,7 +14,7 @@ World Toolkit uses its own spline system, the :wtk-component-spline-container: *
 - In the **Edit** tab of the :wtk-more: **More** module of the [World Toolkit window](../getting-started/world-toolkit-window.md), click **Edit Splines**. While you edit, the button reads **Exit Editing Splines**: click it again to stop.
 - Or click :wtk-new-splines: **Create Splines** on the [Splines Edit toolbar](#splines-edit-toolbar), when it's shown, to start editing with creation on.
 - Or turn on **Always Show All Splines** in the [Spline Settings](settings.md). You can then click a spline's line in the Scene view to select it, and **double-click** a selected spline to start editing it.
-- Or press ++n++ in the Scene view, whatever is selected. Like picking :wtk-splines-context: **WTK: Splines** in Unity's tool context menu, it edits the splines of the module you have open, as its own edit button does. You can change the key in **Edit > Shortcuts**, under **World Toolkit**. While a Particle System is selected, Unity also uses ++n++ for particle playback and asks which one you meant.
+- Or press ++n++ in the Scene view, whatever is selected. Like picking :wtk-splines-context: **WTK: Splines** in Unity's tool context menu, it edits the splines of the module you have open, as its own edit button does. You can change the key in **Edit > Shortcuts**, under **World Toolkit**. While a Particle System is selected, ++n++ is left to Unity's particle playback.
 
 The selected objects' splines, and those of their children, are always drawn, even when you aren't editing and **Always Show All Splines** is off.
 
