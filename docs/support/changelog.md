@@ -86,6 +86,7 @@ What changed in each World Toolkit release, newest first.
 
 - Knife: a cut between two clicks right on the edges of a face skipped that face when each click landed on the neighbouring face across its edge (a band of faces cut with clicks on their shared edges left the middle face uncut)
 - Knife: a cut from a point on an edge to a point off the mesh skipped the face it ran across from that edge, in a perspective view, and could add a stray vertex on the edge beside the point
+- Knife: a point clicked on an edge shared by two faces cuts into the face the cut runs towards; which of the two was under the cursor (a pixel either side of the edge) no longer decides it, so the face was sometimes left uncut
 - Knife: a cut that starts or ends off the mesh lands where the stroke is drawn in a perspective view: on faces seen at an angle it was shifted along their edges, showing up beside the drawn line
 - Knife: the faces it cuts keep their texture where it was on meshes with manual UVs: the new vertices take the UV the face had at that point, where the texture used to smear into streaks
 - **Backface Picking** applies to the highlight and the click in the Scene view: components on faces turned away from the camera (surfaces seen from behind) were highlighted and selected whatever it was set to, ignoring the **Backface** toggles of Components Visibility under **Respect Component Visibility**
