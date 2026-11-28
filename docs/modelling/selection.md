@@ -16,7 +16,7 @@ Pick the component type in the **Modelling Edit** toolbar in the Scene view, or 
 | ++2++ | :wtk-select-edge: Edges |
 | ++3++ | :wtk-select-face: Faces |
 
-Choosing a component mode switches Unity's tool context to **WTK: Editable Mesh**, where clicks select components instead of objects.
+Choosing a component mode switches Unity's tool context to **WTK: Editable Mesh**, where clicks select components instead of objects. ++m++ in the Scene view switches to it too, in the current mode, when an editable mesh is selected (see [Editing in the Scene view](index.md#editing-in-the-scene-view)).
 
 ## :wtk-select: Selecting
 

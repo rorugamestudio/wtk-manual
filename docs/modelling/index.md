@@ -34,6 +34,8 @@ The panel follows what you're doing: picking a primitive switches to **Create**,
 
 When you edit a mesh's vertices, edges or faces, Unity switches its **Tool Context** to **WTK: Editable Mesh**. A **Modelling Edit** toolbar appears in the Scene view with a :wtk-topology: Topology / :wtk-uv-grid: UV switch, the component modes (vertices, edges, faces), the selection tool, vertex painting and X-Ray.
 
+To get there from the keyboard, select an editable mesh and press ++m++ in the Scene view: you edit it in the component mode you used last. Without an editable mesh selected, ++m++ does nothing. You can change the key in **Edit > Shortcuts**, under **World Toolkit**. While a Particle System is selected, Unity also uses ++m++ for particle playback and asks which one you meant.
+
 Many tools also show an options panel in the Scene view (for example **Extrude Options**), where you tweak the operation and then press **Apply** or **Cancel**.
 
 <figure class="wtk-video">
