@@ -98,6 +98,8 @@ The **UV** tab has pivot modes of its own, which the Scene view's **Tool Setting
 
 The tile always sits on the UVs it stands for: dragging a handle, the UV View, the buttons of the **UV** tab and undo move the tile and the pivot along with the UVs. Dragging vertices or edges stretches the texture on their faces, and the tile takes that shape as you drag, not only when you let go. Rotating and scaling work around the pivot, which keeps its point of the tile. The tile stays on the texture tile it started on, whatever the **Origin**, until the face it lies on leaves the selection (selecting more faces doesn't move it) or you press **Reset** in **Pivot Position** or **Pivot Rotation**; then it starts over by the **Origin**. With **Origin** set to **Custom**, the custom pivot always goes with the UVs, and so does **Custom Orient** when you rotate: the **UV** tab has no **Auto Update Custom**.
 
+Some buttons of the **UV** tab move the tile to show what they did, and the pivot goes with it, at **Pivot Alignment On Tile**: **Align UVs To 3D** puts it on the tile it lined up, **Align Elements** on the tile holding the point it aligned to, **Normalize** and **Pack** on the tile they filled, and **Gridify**, **Paste World Scale** and **Match World Size** on the texture tile under the pivot. Undo puts it back.
+
 A short red shaft along U, a green one along V and a small yellow quad centered on the tile's bottom left corner, where U and V start, show which way the texture runs.
 
 **Quick Rotate**
@@ -162,7 +164,7 @@ The **Align Elements** card lines up the selected UVs:
 - **Auto Separate Islands** first makes the selection an island of its own wherever it still shares UVs with faces outside it, then moves only the selection, so the faces around it stay where they are. A selection that already is its own island is left as it is. While it's on, **Move Connected Islands** is turned off.
 - **Move Connected Islands** moves every island the selection touches as one piece instead of moving only the selected elements.
 
-The **Align UVs To 3D** card has a second grid of arrow buttons: each one moves the UVs so the texture tile lines up with that corner, side or the center of the selection, as it's oriented on the mesh. Use it to start a texture exactly at the corner of a wall. It has the same **Auto Separate Islands** and **Move Connected Islands** options, both off by default: the buttons move only the selected UVs, as before. With [**Individual Origins**](#the-uv-pivot-in-the-scene-view) on, each selected island lines up with its own corner, side or center, instead of the selection moving as one piece.
+The **Align UVs To 3D** card has a second grid of arrow buttons: each one moves the UVs so the texture tile lines up with that corner, side or the center of the selection, as it's oriented on the mesh, and the Scene view's UV tile moves to that tile. Use it to start a texture exactly at the corner of a wall. It has the same **Auto Separate Islands** and **Move Connected Islands** options, both off by default: the buttons move only the selected UVs, as before. With [**Individual Origins**](#the-uv-pivot-in-the-scene-view) on, each selected island lines up with its own corner, side or center, instead of the selection moving as one piece.
 
 ## :lucide-scan: Projection
 
