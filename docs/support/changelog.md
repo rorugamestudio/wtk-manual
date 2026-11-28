@@ -42,6 +42,9 @@ What changed in each World Toolkit release, newest first.
 - ++m++ in the Scene view enters **WTK: Editable Mesh** when an editable mesh is selected, in the component mode used last; without one it does nothing, and while a Particle System is selected it's left to Unity's particle playback. The key can be changed in **Edit > Shortcuts**, under **World Toolkit**. See [Editing in the Scene view](../modelling/index.md#editing-in-the-scene-view)
 - While you drag UV vertices or edges with the handles in the Scene view, the UV tile stretches and skews with the texture on the faces as you drag, instead of moving as a whole and taking its new shape when you let go. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
 - The Scene view's UV tile follows UV View drags without slowing them down on large meshes
+- The Scene view's UV tile sits on one of the texture's tiles and stays there, with **Origin** **Center** too: it follows every UV edit until the face it lies on leaves the selection or you press **Reset** in **Pivot Position** or **Pivot Rotation**. See [The UV pivot in the Scene view](../modelling/uvs.md#the-uv-pivot-in-the-scene-view)
+- Setting a custom UV pivot by hand puts the UV tile on the texture tile under the pivot and sets **Pivot Alignment On Tile** to where the pivot is on that tile, so the pivot stays where you put it
+- The **UV** tab has no **Auto Update Custom**: the custom pivot and **Custom Orient** always follow the UVs there. The asterisk that warns about **Individual Origins** with **Origin** **Custom** is now on the **Individual Origins** toggle
 
 ### :wtk-roads: Roads
 

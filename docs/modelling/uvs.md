@@ -80,23 +80,23 @@ The fields a tool doesn't use are grayed out. **Reset** brings back the defaults
 
 ### :wtk-pivot-origin-custom: The UV pivot in the Scene view
 
-While you edit UVs in the Scene view, the pivot is the UV tile and the handle together. The tile drawn on the selection has the shape the texture has on the selected faces, and the handle sits on its point at **Pivot Alignment On Tile** **U** and **V**, from 0 to 1 across and up the tile (0.5, 0.5 is its center), set in the **Pivot Position** card or the Scene view's **Pivot Position** overlay. A new **U** or **V** keeps the tile and moves the pivot inside it.
+While you edit UVs in the Scene view, the pivot is the UV tile and the handle together. The tile drawn on the selection is one of the texture's own tiles, from one whole UV coordinate to the next, with the shape the texture has on the selected faces, and the handle sits on its point at **Pivot Alignment On Tile** **U** and **V**, from 0 to 1 across and up the tile (0.5, 0.5 is its center), set in the **Pivot Position** card or the Scene view's **Pivot Position** overlay. A new **U** or **V** keeps the tile and moves the pivot inside it.
 
 The **UV** tab has pivot modes of its own, which the Scene view's **Tool Settings** and the ++z++ / ++x++ shortcuts follow while you edit UVs. The **Topology** tab keeps its own.
 
 **Origin**
-:   **Center**: the tile is the texture tile under the selection's center, read from the UVs as they are now.
-:   **Custom**: the pivot is at **Custom Origin**, set with the field, its **Edit** button, or **Set Custom**, which keeps the pivot where it is now. Setting it moves the tile and the handle without changing the UVs. **Reset** goes back to **Center**.
+:   **Center**: the tile starts on the texture tile under the selection's center.
+:   **Custom**: the pivot is at **Custom Origin**, set with the field, its **Edit** button, or **Set Custom**, which keeps the pivot where it is now. Setting it puts the tile on the texture tile under the pivot and sets **Pivot Alignment On Tile** **U** and **V** to where the pivot is on that tile: the pivot stays where you put it, and the tile stays on the texture's tiles. It moves the tile and the handle without changing the UVs. **Reset** goes back to **Center**.
 
 **Individual Origins**
-:   Gives each selected UV island its own tile, the texture tile under the island's center, and its own pivot at **Pivot Alignment On Tile**. **Rotate** and **Scale** turn and scale every island around its own pivot, and the Scene view draws one tile per island; the handle stays on the pivot of the **Origin**. With **Origin** set to **Custom**, the tiles stay centered on their islands, not on the custom pivot: **Pivot Position**'s **Auto Update Custom** shows an asterisk, and its tooltip says why.
+:   Gives each selected UV island its own tile, the texture tile under the island's center, and its own pivot at **Pivot Alignment On Tile**. **Rotate** and **Scale** turn and scale every island around its own pivot, and the Scene view draws one tile per island; the handle stays on the pivot of the **Origin**. With **Origin** set to **Custom**, the tiles stay centered on their islands, not on the custom pivot: **Individual Origins** shows an asterisk, and its tooltip says why.
 
 **Orient**
 :   **Global**: Unity's own **Move**, **Rotate** and **Scale** handles, along the world axes.
 :   **UV**: a 2D gizmo along the tile's edges, even when the texture skews the tile into a rhombus: **Move** has an X and a Y arrow and a 2-axis square between them, **Rotate** turns around the tile's normal, and **Scale** stretches along X and Y. The **Rect** tool frames the selection along the tile's edges too.
 :   **Custom**: along **Custom Orient**, with the handles chosen in **Custom Gizmo**: the **2D Gizmo** or Unity's **3D Gizmo**. The tile keeps the shape of the texture. **Reset** puts **Orient** back to **UV**, and **Custom Orient** back to the world axes for the 3D gizmo or along the tile for the 2D one.
 
-The tile always sits on the UVs it stands for: dragging a handle, the UV View, the buttons of the **UV** tab and undo move the tile and the pivot along with the UVs. Dragging vertices or edges stretches the texture on their faces, and the tile takes that shape as you drag, not only when you let go. Rotating and scaling work around the pivot, which keeps its point of the tile. With **Origin** set to **Custom**, **Pivot Position**'s **Auto Update Custom** decides what the custom pivot does when the UVs move under it: on, it goes with the UVs it stands on; off, it keeps its place, and the tile is the one under it now.
+The tile always sits on the UVs it stands for: dragging a handle, the UV View, the buttons of the **UV** tab and undo move the tile and the pivot along with the UVs. Dragging vertices or edges stretches the texture on their faces, and the tile takes that shape as you drag, not only when you let go. Rotating and scaling work around the pivot, which keeps its point of the tile. The tile stays on the texture tile it started on, whatever the **Origin**, until the face it lies on leaves the selection (selecting more faces doesn't move it) or you press **Reset** in **Pivot Position** or **Pivot Rotation**; then it starts over by the **Origin**. With **Origin** set to **Custom**, the custom pivot always goes with the UVs, and so does **Custom Orient** when you rotate: the **UV** tab has no **Auto Update Custom**.
 
 A short red shaft along U, a green one along V and a small yellow quad centered on the tile's bottom left corner, where U and V start, show which way the texture runs.
 

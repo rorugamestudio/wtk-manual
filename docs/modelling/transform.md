@@ -40,7 +40,7 @@ With **Origin** set to **Custom**:
 
 - **Set Custom** stores the center of the current selection in **Custom Origin**.
 - **Edit** moves the stored pivot with a handle in the Scene view.
-- **Auto Update Custom** moves the stored pivot along with the selection when you use **Move**.
+- **Auto Update Custom** moves the stored pivot along with the selection when you use **Move**. The **UV** tab doesn't have it: there the pivot always follows the UVs.
 - **Reset** sets **Origin** back to **Center** and the stored pivot to the center of the selection.
 
 **Custom Orient** works the same way, with its own **Auto Update Custom** following **Rotate**; its **Reset** sets **Orient** back to **Global** and **Custom Orient** to zero. The **Pivot Position** and **Pivot Rotation** cards of the Modelling Toolkit window and the Scene view's pivot overlays have the same settings.
