@@ -106,7 +106,8 @@ Cuts new edges across faces by hand.
 
 - **Click** on surfaces or edges to place cut points.
 - **Click** off the mesh to place a point pinned to the screen: while you orbit the view it stays where it is on screen, and the cut it makes follows the view. The next click on the mesh fixes these points to the view of that moment, so their cuts stay as they are when you orbit again. ++backspace++ on that click pins them to the screen again.
-- Hold ++shift++ over an edge for a **loop cut** all around the mesh, then click to apply.
+- Before the first point, hold ++shift++ over an edge for a **loop cut** all around the mesh, then click to apply.
+- After the first point, hold ++shift++ to lock the cut's direction to steps of **Angle Step** from **Angle Reference**: the point slides along the locked line. A vertex near the point on the line is taken instead, so no new vertex lands right beside it; otherwise the point lands where the line crosses an edge, when the Knife snaps to vertices and edges (Snapping's **Vertex** and **Edge**, or **Force Snap**).
 - Press ++enter++ or **right-click** to apply the cut.
 - ++backspace++ removes the last point, ++esc++ cancels.
 
@@ -124,6 +125,12 @@ Cuts new edges across faces by hand.
 
 **Loop Step**
 :   Snaps the ++shift++ loop cut in steps along its edge the same way.
+
+**Angle Step**
+:   The angle, in degrees, between the directions ++shift++ locks the cut to after its first point. 45 by default.
+
+**Angle Reference**
+:   What the locked angle is measured from. **Surface**: the world's horizontal on the face being cut (the world X axis on a floor), so a 90° cut on a wall seen in perspective is square on the wall. **Screen**: the Scene view's horizontal. **Edge**: the edge the previous point is on (the world's horizontal when it isn't on an edge). A previous point off the mesh always uses **Screen**.
 
 <figure class="wtk-video">
   <video controls muted loop playsinline preload="none" poster="../../assets/videos/modelling/knife.webp">
