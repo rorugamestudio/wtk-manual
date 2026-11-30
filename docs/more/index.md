@@ -60,6 +60,12 @@ Camera, Scene view background and snapping highlight options, the spline and spa
 
     Name objects in the Scene view with a line and a label you can read from far away.
 
+-   :wtk-ruler:{ .lg .middle } **[Rulers](rulers.md)**
+
+    ---
+
+    Construction lines, circles and arcs to measure, line things up and snap to.
+
 -   :lucide-settings:{ .lg .middle } **[More Settings](settings.md)**
 
     ---

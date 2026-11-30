@@ -123,6 +123,7 @@ Press ++shift+v++ to turn snapping on or off. The :wtk-snap: **Snapping** overla
 | **Vertex**, **Edge**, **Face Surface** | Snaps to vertices, to edges, or to any point on a face. |
 | **Edge Center**, **Face Center** | Snaps to the middle of edges and faces. |
 | **Spline Knot** | Snaps to spline knots. |
+| **Ruler** | Snaps to the [rulers](../more/rulers.md) shown: their ends, middles, centers and crossings, and anywhere along them. |
 | **Increment** | Moves in fixed steps. |
 | **Surface (Collider)** | Snaps to the colliders in the scene. |
 | **Projected Edge**, **Projected Face** | Snaps to visible edges or faces projected along an axis. **Automatic** follows the axis of the handle you drag, or the normal of a plane handle; dragging freely needs **X**, **Y** or **Z**. |

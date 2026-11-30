@@ -75,6 +75,7 @@ nav = [
     { "Ground Snap" = "more/ground-snap.md" },
     { "Scene View Modes" = "more/scene-view-modes.md" },
     { "Scene Labels" = "more/scene-labels.md" },
+    { "Rulers" = "more/rulers.md" },
     { "More Settings" = "more/settings.md" },
     { "Command Line" = "more/command-line.md" },
   ] },
