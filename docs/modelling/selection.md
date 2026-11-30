@@ -33,6 +33,13 @@ Copies of a vertex or edge on the same spot, such as the separate vertices each 
 
 The highlighted vertex or edge also **glows** into the faces it belongs to, fading away from it, so you can see which copy a click takes: a vertex or edge shared by several faces glows on all of them, a split copy only on its own face. Turn the glow off or change its color and size under [Preselection Glow](settings.md#preselection-glow).
 
+<figure class="wtk-video">
+  <video controls muted loop playsinline preload="none" poster="../../assets/videos/modelling/preselection-glow.webp">
+    <source src="../assets/videos/modelling/preselection-glow.mp4" type="video/mp4">
+  </video>
+  <figcaption>At the foot of a wall, the edge or vertex under the cursor glows into the face it belongs to, the floor's or the wall's, and a click selects that one.</figcaption>
+</figure>
+
 ### :lucide-mouse-pointer-click: Double-click
 
 A double-click selects a whole group of components at once. What it selects depends on the component mode, and on whether you clicked another component of the same mesh first:
