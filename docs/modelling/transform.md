@@ -18,7 +18,6 @@ Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/*
 | Origin | Pivot |
 |---|---|
 | :wtk-pivot-origin-center: **Center** | The center of the whole selection. |
-| :wtk-pivot-origin-individual: **Individual** | Each selected element transforms around its own center. |
 | :wtk-pivot-origin-custom: **Custom** | A position you stored with **Set Custom**. |
 
 **Orient** sets how the handle is rotated:
@@ -32,7 +31,18 @@ Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/*
 | :wtk-pivot-orientation-custom: **Custom** | A rotation you stored with **Set Custom**, or set with **Point to**, which aims from the custom pivot toward the selection. |
 | **Grid** | Unity 7 only: aligned to the Scene view grid. |
 
-Unity's own shortcuts cycle them: ++z++ through the origins and ++x++ through the orientations. The Scene view briefly shows the new choice, such as *Pivot Origin: Individual*.
+Unity's own shortcuts cycle them: ++z++ through the origins and ++x++ through the orientations. The Scene view briefly shows the new choice, such as *Pivot Origin: Custom*.
+
+### :wtk-pivot-origin-individual: Individual Origins
+
+**Individual Origins**, in the **Pivot Position** card of the Modelling Toolkit window and the Scene view's **Pivot Position** overlay, transforms each selected vertex, edge or face on its own instead of the selection as one piece:
+
+- **Rotate** and **Scale** turn and scale each element around its own center.
+- With **Orient** set to **Normal**, **Edges** or **Local**, each element also moves, turns and scales along its own axes: its own normal, its own edges, or the axes of its own object. Moving all the faces of a box along **Z** with **Orient** **Normal** pushes each face out along its own normal, the way Extrude does. With **Global**, **Custom** or **Grid** every element shares the handle's axes, so **Move** moves the selection as usual.
+
+The handle stays on the **Origin**, turned as the whole selection; what you do with it, each element does in its own axes. Elements that share vertices stay joined: a shared vertex goes where the planes of the faces around it meet after each one's move, as with Extrude, so faces stay flat. Where the planes leave it free, such as between faces side by side in one plane, it goes to the average of where each element would take it. **Numeric Transform**, repeats and [Proportional Transform](#transform-options) follow it too.
+
+A small XYZ gizmo at each element's own center shows the axes it works along. **Show Individual Origin Gizmos**, in the Modelling Settings' [Misc](settings.md#misc), hides them.
 
 ### :wtk-pivot-origin-custom: Custom pivots
 

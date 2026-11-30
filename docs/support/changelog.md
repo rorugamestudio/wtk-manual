@@ -8,6 +8,16 @@ What changed in each World Toolkit release, newest first.
 
 <div class="wtk-version-picker"></div>
 
+## :lucide-tag: v0.0.8
+
+!!! warning "Upgrading from v0.0.7"
+    - **Origin** **Individual** is now the **Individual Origins** toggle, in the **Pivot Position** card and overlay: a pivot saved as **Individual** comes back as **Center** with **Individual Origins** on, and ++z++ cycles **Center** and **Custom**. Vertices shared by the elements no longer go to the average of where each element takes them, but where the elements' planes meet, so connected faces stay flat. See [Individual Origins](../modelling/transform.md#individual-origins).
+
+### :wtk-modelling: Modelling (Editable Mesh)
+
+- **Individual Origins** for topology editing: **Rotate** and **Scale** work around each selected vertex, edge or face's own center and, with **Orient** **Normal**, **Edges** or **Local**, **Move**, **Rotate** and **Scale** work along each element's own axes. Faces that share edges stay joined where their planes meet, so moving the faces of a box along their normals works like Extrude. See [Individual Origins](../modelling/transform.md#individual-origins)
+- A small XYZ gizmo marks each element's own center and axes while **Individual Origins** is on; **Show Individual Origin Gizmos** in the Modelling Settings (**Misc**) hides it. See [Misc](../modelling/settings.md#misc)
+
 ## :lucide-tag: v0.0.7
 
 !!! warning "Upgrading from v0.0.6"
