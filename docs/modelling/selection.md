@@ -159,3 +159,22 @@ For whole objects, the **Mesh** card has:
 The **XR** button in the Modelling Edit toolbar turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
 
 X-Ray only shows while you're editing a mesh, but it stays on: leave the editing context and come back, or restart Unity, and it's still active until you click **XR** again.
+
+## :wtk-exploded-faces: Exploded Faces
+
+The **Exploded Faces** button, next to **XR** in the Modelling Edit toolbar, shows the selected meshes with their faces pulled apart: each face moves away from its place along its own normal. Faces hidden behind others, faces lying on top of each other and faces turned the wrong way become easy to spot.
+
+- Faces looking at the camera keep the mesh's materials.
+- Faces turned away from the camera are filled in red, with an outline. A face flipped the wrong way, or a copy of a face turned the other way, shows up in red. Through the gaps between the faces you also see the backs of the faces on the far side, in red too.
+
+Only the view changes: the vertices, edges and selection stay where the mesh really is, and that's where you click and edit.
+
+The arrow next to the button opens its options:
+
+**Activate**
+:   Turns the view on or off, like the button.
+
+**Distance**
+:   How far each face moves along its normal, in world units (0 to 1).
+
+Like X-Ray, Exploded Faces only shows while you're editing a mesh, and it stays on until you turn it off. You can use both at once.

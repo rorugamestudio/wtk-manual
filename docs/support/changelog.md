@@ -17,6 +17,7 @@ What changed in each World Toolkit release, newest first.
 
 - **Individual Origins** for topology editing: **Rotate** and **Scale** work around each selected vertex, edge or face's own center and, with **Orient** **Normal**, **Edges** or **Local**, **Move**, **Rotate** and **Scale** work along each element's own axes. Faces that share edges stay joined where their planes meet, so moving the faces of a box along their normals works like Extrude. See [Individual Origins](../modelling/transform.md#individual-origins)
 - A small XYZ gizmo marks each element's own center and axes while **Individual Origins** is on; **Show Individual Origin Gizmos** in the Modelling Settings (**Misc**) hides it. See [Misc](../modelling/settings.md#misc)
+- **Exploded Faces**, next to **XR** in the Modelling Edit toolbar: the selected meshes are shown with each face moved along its normal, the faces turned away from the camera in red, so hidden, overlapping and flipped faces stand out. Its arrow sets the **Distance**. See [Exploded Faces](../modelling/selection.md#exploded-faces)
 
 ## :lucide-tag: v0.0.7
 
