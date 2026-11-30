@@ -70,6 +70,12 @@ Many tools also show an options panel in the Scene view (for example **Extrude O
 
     Surfaces through a series of profile splines, guided by rails or a centerline.
 
+-   :wtk-component-editable-primitive:{ .lg .middle } **[Smart Surfaces](smart-surfaces.md)**
+
+    ---
+
+    Ground and open surfaces whose faces join themselves from points you add and move.
+
 -   :wtk-select:{ .lg .middle } **[Selection](selection.md)**
 
     ---
