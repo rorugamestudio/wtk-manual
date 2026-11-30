@@ -55,6 +55,43 @@ Cylinders, cones, spheres and tori also have a **Pivot**: **Base** puts the pivo
 
 While a mesh is controlled by its primitive, its vertices, edges and faces can't be edited directly. Click **Make Editable** at the top of the **Topology** tab to turn it into a regular Editable Mesh and edit the topology. After that, the primitive parameters are gone.
 
+## :lucide-layers-3: Modifiers
+
+Modifiers build on an Editable Mesh without changing its faces, the way a thickness or a shell would be added in a 3D package. Add **Add Component > World Toolkit > Modelling > Editable Mesh Modifiers** to the object: it holds a stack of modifiers, each working on the result of the ones above it. The object renders and collides with the result, while the Editable Mesh keeps its own faces. You go on editing those in the Scene view, and the result is drawn live around them.
+
+**Filters**
+:   Named sets of faces that the modifiers pick from. Add one with **+** and choose its type, then give it a **Name**. A **Normal Direction** filter takes the faces whose normal lies between **Start Angle** and **End Angle** degrees from its **Direction**, measured in the object's **Local** space (the direction turns with the object) or in the **World**.
+
+**Modifiers**
+:   Applied from top to bottom. Add one with **+** and choose its type. Each has **Enabled** (off, it's skipped, and its entry turns red) and a **Scope**: the faces it works on, built step by step. Each step adds (**Add**) or removes (**Remove**) the faces of a filter. With no steps the modifier works on every face, and a first step that removes starts from every face.
+
+**Rebuild**
+:   Builds the result again now.
+
+**Apply**
+:   Makes the result the Editable Mesh's own faces and removes the component. It can be undone.
+
+A warning at the top of the component tells when the result can't be built. The result is stored with the scene's other generated meshes (see [Scene Meshes](settings.md#scene-meshes)). Disable the component to see and render the Editable Mesh's own faces again.
+
+### :lucide-layers-2: Shell
+
+Moves the faces in its scope to give them a thickness. Their UVs, colors, normals and shading carry over.
+
+**Amount**
+:   How far the faces move, in the object's units (world units for **Absolute** in **World** space). A negative value grows the shell the other way.
+
+**Direction**
+:   **Normals**: every face moves along its own normal. **Absolute**: every face moves along one direction, the **Absolute Direction**, in **Local** or **World** **Space**.
+
+**Even Thickness**
+:   With **Normals**, keeps every face **Amount** away from where it was, moving corners further out. Off, corners move **Amount** along their average normal, which thins the shell at sharp corners.
+
+**Keep Source Faces**
+:   Keeps the original faces, flipped, so the shell closes a volume: a plane becomes a slab. Off, the faces just move, and the mesh grows (the top of a box rises). On by default.
+
+**Rims**
+:   Builds side walls along the open borders of the faces in scope, joining them to where they were.
+
 ## :lucide-combine: Combining and splitting objects
 
 In the **Topology** tab, under **Modify**:
