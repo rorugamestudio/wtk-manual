@@ -6,12 +6,14 @@ icon: wtk/ruler
 
 Rulers are construction lines, circles and arcs that you draw in the Scene view to measure lengths and angles and to line things up. Mesh components, spline knots and other rulers snap to them. They're guides for the editor only: they belong to :wtk-component-ruler-group: **Ruler Group** objects tagged **EditorOnly**, so builds leave them out.
 
+With the **Ruler** option of [Snapping](../modelling/transform.md#snapping) on, the snapping takes rulers as mesh geometry: their lines, circles and arcs are edges, their ends, centers and crossings are vertices, and the middles of lines and arcs are edge centers. The **Vertex**, **Edge**, **Edge Center** and **Projected Edge** modes snap to them with their own tolerances, so turn on the modes you want along with **Ruler**.
+
 ## :wtk-ruler: Ruler Tools
 
 The **Ruler Tools** overlay sits on the Scene view's left toolbar by default and works in every tool context:
 
 :wtk-ruler: **Show Rulers**
-:   Draws the rulers of the visible ruler groups and lets the snapping use them (the **Ruler** mode of [Snapping](../modelling/transform.md#snapping)). On by default.
+:   Draws the rulers of the visible ruler groups and lets the snapping use them (the **Ruler** option of [Snapping](../modelling/transform.md#snapping)). On by default.
 
 :wtk-ruler-edit: **Edit Rulers**
 :   Turns on the **Edit Rulers** tool to select and change rulers. See [Editing rulers](#editing-rulers).

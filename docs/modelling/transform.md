@@ -133,7 +133,7 @@ Press ++shift+v++ to turn snapping on or off. The :wtk-snap: **Snapping** overla
 | **Vertex**, **Edge**, **Face Surface** | Snaps to vertices, to edges, or to any point on a face. |
 | **Edge Center**, **Face Center** | Snaps to the middle of edges and faces. |
 | **Spline Knot** | Snaps to spline knots. |
-| **Ruler** | Snaps to the [rulers](../more/rulers.md) shown: their ends, middles, centers and crossings, and anywhere along them. |
+| **Ruler** | Uses the [rulers](../more/rulers.md) shown as if they were mesh geometry, snapped to by the other modes: their lines, circles and arcs are edges (**Edge**, **Projected Edge**), their ends, centers and crossings are vertices (**Vertex**, and ++v++), and the middles of lines and arcs are edge centers (**Edge Center**). On its own it snaps to nothing, and it has no tolerance of its own. |
 | **Increment** | Moves in fixed steps. |
 | **Surface (Collider)** | Snaps to the colliders in the scene. |
 | **Projected Edge**, **Projected Face** | Snaps to visible edges or faces projected along an axis. **Automatic** follows the axis of the handle you drag, or the normal of a plane handle; dragging freely needs **X**, **Y** or **Z**. |
@@ -145,6 +145,8 @@ When several copies of a vertex or edge sit on the same spot (split corners, fac
 While you drag one arrow of the **Move** handle, snapping only moves the selection along that arrow's axis; a plane handle snaps along its two axes.
 
 ### :lucide-arrow-down-to-dot: Projected snaps
+
+With **Ruler** on, **Projected Edge** projects onto rulers too: a line ruler like an edge (its whole line), a circle or an arc onto its whole circle. Where the circle offers two places to land, the snap takes the one on the part of the curve under the cursor, and the rest of an arc's circle shows dashed.
 
 **Projected Face** lands on the surface of the face as it's drawn, even when the face isn't flat. The point has to fall inside the face: when the pivot isn't over the face under the cursor, it lands on the face of that mesh it is over, and with nothing of the mesh on its axis there's no snap. Faces that move with the selection aren't targets.
 

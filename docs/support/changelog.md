@@ -12,6 +12,7 @@ What changed in each World Toolkit release, newest first.
 
 !!! warning "Upgrading from v0.0.7"
     - **Origin** **Individual** is now the **Individual Origins** toggle, in the **Pivot Position** card and overlay: a pivot saved as **Individual** comes back as **Center** with **Individual Origins** on, and ++z++ cycles **Center** and **Custom**. Vertices shared by the elements no longer go to the average of where each element takes them, but where the elements' planes meet, so connected faces stay flat. See [Individual Origins](../modelling/transform.md#individual-origins).
+    - The **Ruler** snapping option no longer snaps by itself: it makes the rulers count as mesh geometry for the other modes. Turn on **Vertex** for their ends, centers and crossings, **Edge Center** for their middles and **Edge** for anywhere along them; each uses its own tolerance, and the Ruler **Tolerance** is gone. See [Snapping](../modelling/transform.md#snapping).
 
 ### :wtk-modelling: Modelling (Editable Mesh)
 
@@ -19,6 +20,11 @@ What changed in each World Toolkit release, newest first.
 - A small XYZ gizmo marks each element's own center and axes while **Individual Origins** is on; **Show Individual Origin Gizmos** in the Modelling Settings (**Misc**) hides it. See [Misc](../modelling/settings.md#misc)
 - **Exploded Faces**, next to **XR** in the Modelling Edit toolbar: the selected meshes are shown with each face moved along its normal, the faces turned away from the camera in red, so hidden, overlapping and flipped faces stand out. Its arrow sets the **Distance**. See [Exploded Faces](../modelling/selection.md#exploded-faces)
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
+
+### :lucide-ruler: Rulers
+
+- Snapping takes rulers as mesh geometry while **Ruler** is on: lines, circles and arcs are edges, their ends, centers and crossings vertices and the middles of lines and arcs edge centers, so **Vertex** (and ++v++), **Edge**, **Edge Center** and **Projected Edge** work with them, in Modelling and spline snapping. See [Snapping](../modelling/transform.md#snapping)
+- **Projected Edge** onto rulers: a line projects like an edge, a circle or an arc onto its whole circle, landing on the part of the curve under the cursor; **Individual Origins** and **Projection Offset** apply. See [Projected snaps](../modelling/transform.md#projected-snaps)
 
 ## :lucide-tag: v0.0.7
 
