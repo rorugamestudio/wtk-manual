@@ -306,7 +306,7 @@ Click :wtk-brush: **Paint** in the Modelling Edit toolbar to paint vertex colors
 :   Paints only the corners of the face under the cursor. Turn it off to paint every face inside the brush.
 
 **Hide Overlays**
-:   On by default: while **Paint** is on, the mesh shows as it renders, without the vertices, edges, faces and X-Ray of the editing context drawn over it, so you see the colors as you paint them.
+:   On by default: while **Paint** is on, the mesh shows as it renders, without the vertices, edges, faces and views (X-Ray, Exploded Faces, Textureless) of the editing context drawn over it, so you see the colors as you paint them.
 
 <figure class="wtk-video">
   <video controls muted loop playsinline preload="none" poster="../../assets/videos/modelling/vertex-paint.webp">

@@ -154,20 +154,22 @@ For whole objects, the **Mesh** card has:
 - **Isolate** shows only the selected objects.
 - **Reveal** shows the other hidden objects again.
 
-## :lucide-scan-eye: X-Ray
+## :wtk-x-ray: X-Ray
 
-The **XR** button in the Modelling Edit toolbar turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
+The views of the selected meshes are grouped at the top of the Modelling Edit toolbar: :wtk-x-ray: **X-Ray**, :wtk-exploded-faces: **Exploded Faces** and :wtk-textureless: **Textureless**. Each one is its own toggle, so you can turn on several at once.
+
+The **X-Ray** button turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
 
 <figure markdown="span" class="wtk-ui-wide">
   ![A W-shaped mesh seen through in X-Ray](../assets/images/modelling/x-ray.webp){ loading=lazy }
   <figcaption>X-Ray: the selected mesh is see-through, so the edges and vertices on its far side show, as does what stands behind it.</figcaption>
 </figure>
 
-X-Ray only shows while you're editing a mesh, but it stays on: leave the editing context and come back, or restart Unity, and it's still active until you click **XR** again.
+X-Ray only shows while you're editing a mesh, but it stays on: leave the editing context and come back, or restart Unity, and it's still active until you click **X-Ray** again.
 
 ## :wtk-exploded-faces: Exploded Faces
 
-The **Exploded Faces** button, next to **XR** in the Modelling Edit toolbar, shows the selected meshes with their faces pulled apart: each face moves away from its place along its own normal. Faces hidden behind others, faces lying on top of each other and faces turned the wrong way become easy to spot.
+The **Exploded Faces** button, below **X-Ray** in the Modelling Edit toolbar, shows the selected meshes with their faces pulled apart: each face moves away from its place along its own normal. Faces hidden behind others, faces lying on top of each other and faces turned the wrong way become easy to spot.
 
 <figure markdown="span" class="wtk-ui-wide">
   ![A W-shaped mesh with its faces pulled apart](../assets/images/modelling/exploded-faces.webp){ loading=lazy }
@@ -188,3 +190,25 @@ The arrow next to the button opens its options:
 :   How far each face moves along its normal, in world units (0 to 1).
 
 Like X-Ray, Exploded Faces only shows while you're editing a mesh, and it stays on until you turn it off. You can use both at once.
+
+## :wtk-textureless: Textureless
+
+The **Textureless** button, below **Exploded Faces** in the Modelling Edit toolbar, shows the selected meshes in one color, without their materials and textures, shaded by a light that follows the camera. With the textures out of the way the shape reads at a glance: faces turned toward the light are bright, the others darker, whatever their materials.
+
+The arrow next to the button opens its options:
+
+**Activate**
+:   Turns the view on or off, like the button.
+
+**Color**
+:   The color the meshes are shown in.
+
+**Flat Faces**
+:   Shades each face by its own plane, so every face stands apart. Off, the shading follows the mesh's normals, smooth where the mesh renders smooth.
+
+It works with the other views:
+
+- With **Exploded Faces**, the faces pulled apart take the Textureless color instead of the mesh's materials.
+- With **X-Ray**, the see-through meshes take the Textureless color, shaded, instead of the X-Ray blue.
+
+Like the other views, Textureless only shows while you're editing a mesh, and it stays on until you turn it off.
