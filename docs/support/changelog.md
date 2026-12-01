@@ -28,6 +28,7 @@ What changed in each World Toolkit release, newest first.
 - ++shift++ keeps the proportions while you scale with the **Rect** tool, in the Scene view and the UV View.
 - The **Rect** tool snaps in the Scene view, for topology and UVs: the center, corner or side you drag lands on the snap target, as **Move** does; in UV editing the selected faces' own vertices and edges are targets too. See [Snapping](../modelling/transform.md#snapping)
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
+- With **Show Object Pivot** off, moving or rotating an object's pivot shows it for a moment, fading out, so you see where it went. See [Object pivot](../modelling/transform.md#object-pivot)
 
 ### :lucide-ruler: Rulers
 

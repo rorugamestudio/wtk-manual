@@ -102,7 +102,7 @@ With any other tool active, or while you edit a pivot, the section is grayed out
 The **Object Pivot** overlay in the Scene view works on the selected Editable Mesh object's own pivot, its Transform. Docked in a Scene view toolbar, it becomes a dropdown with the pivot icon that opens the same options. Its buttons move or rotate that pivot without moving the mesh:
 
 **Show Object Pivot**
-:   Draws the selected object's pivot in the Scene view.
+:   Draws the selected object's pivot in the Scene view. While it is off, the pivot still shows for a moment when you move or rotate it, with these buttons or by editing it in the Scene view, and then fades out.
 
 **Align To Selection Pivot**
 :   Moves the object's pivot to the pivot of the current component selection.
