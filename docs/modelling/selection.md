@@ -17,7 +17,7 @@ Pick the component type in the **Modelling Edit** toolbar in the Scene view, or 
 | ++3++ | :wtk-select-face: Faces |
 | ++4++ | :wtk-modelling: Connected Faces |
 
-**Connected Faces** works like **Faces**, but a face you click or box selects every face connected to it through the mesh's edges: a whole separate piece of the mesh at once, like the UV mode's **Connected 3D**. The selection is made of faces, so everything that works on faces works on it. Double-clicks don't apply in this mode.
+**Connected Faces** works like **Faces**, but a face you click or box selects every face connected to it through the mesh's edges: a whole separate piece of the mesh at once, like the UV mode's **Connected 3D**. The highlight under the cursor already shows the whole piece a click selects. The selection is made of faces, so everything that works on faces works on it. Double-clicks don't apply in this mode.
 
 Choosing a component mode switches Unity's tool context to **WTK: Editable Mesh**, where clicks select components instead of objects. ++m++ in the Scene view switches to it too, in the current mode, when an editable mesh is selected (see [Editing in the Scene view](index.md#editing-in-the-scene-view)).
 
