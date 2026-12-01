@@ -158,6 +158,11 @@ For whole objects, the **Mesh** card has:
 
 The **XR** button in the Modelling Edit toolbar turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
 
+<figure markdown="span" class="wtk-ui-wide">
+  ![A W-shaped mesh seen through in X-Ray](../assets/images/modelling/x-ray.webp){ loading=lazy }
+  <figcaption>X-Ray: the selected mesh is see-through, so the edges and vertices on its far side show, as does what stands behind it.</figcaption>
+</figure>
+
 X-Ray only shows while you're editing a mesh, but it stays on: leave the editing context and come back, or restart Unity, and it's still active until you click **XR** again.
 
 ## :wtk-exploded-faces: Exploded Faces
