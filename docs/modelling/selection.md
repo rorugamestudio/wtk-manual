@@ -164,6 +164,11 @@ X-Ray only shows while you're editing a mesh, but it stays on: leave the editing
 
 The **Exploded Faces** button, next to **XR** in the Modelling Edit toolbar, shows the selected meshes with their faces pulled apart: each face moves away from its place along its own normal. Faces hidden behind others, faces lying on top of each other and faces turned the wrong way become easy to spot.
 
+<figure markdown="span" class="wtk-ui-wide">
+  ![A W-shaped mesh with its faces pulled apart](../assets/images/modelling/exploded-faces.webp){ loading=lazy }
+  <figcaption>Exploded Faces: the faces looking at the camera keep their material, the backs of the faces show in red through the gaps.</figcaption>
+</figure>
+
 - Faces looking at the camera keep the mesh's materials.
 - Faces turned away from the camera are filled in red, with an outline. A face flipped the wrong way, or a copy of a face turned the other way, shows up in red. Through the gaps between the faces you also see the backs of the faces on the far side, in red too.
 
