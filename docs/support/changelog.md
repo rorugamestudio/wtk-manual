@@ -26,7 +26,7 @@ What changed in each World Toolkit release, newest first.
 - **Connected Faces**, after **Faces** in the Modelling Edit toolbar (++4++): a face you click or box selects every face connected to it in the mesh, like the UV mode's **Connected 3D**, and the highlight under the cursor shows that whole piece. See [Component modes](../modelling/selection.md#component-modes)
 - The UV **Rect** tool in the Scene view covers the texture tile under the selection, whatever the **Orient**, and **Tiles U** / **Tiles V** in **Rect Options** work again: they widen it to more tiles toward +U and +V. See [UVs](../modelling/uvs.md)
 - ++shift++ keeps the proportions while you scale with the **Rect** tool, in the Scene view and the UV View.
-- The **Rect** tool snaps in the Scene view, for topology and UVs: the center, corner or side you drag lands on the snap target, as **Move** does. See [Snapping](../modelling/transform.md#snapping)
+- The **Rect** tool snaps in the Scene view, for topology and UVs: the center, corner or side you drag lands on the snap target, as **Move** does; in UV editing the selected faces' own vertices and edges are targets too. See [Snapping](../modelling/transform.md#snapping)
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
 
 ### :lucide-ruler: Rulers
