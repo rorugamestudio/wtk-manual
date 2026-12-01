@@ -99,9 +99,6 @@ The snapping options, in two groups: **Scene View** and **UV View**. They're the
 **Backface Picking**
 :   Whether you can pick components on faces turned away from the camera: **Off**, following the visibility settings (**Respect Component Visibility**: the **Backface** toggle of the vertex, edge or face row in [Components Visibility](#components-visibility)), or always (**Always True**). It applies to the highlight and to the click alike.
 
-**Show Face Orientation**
-:   Draws faces blue from the front and red from the back. Quick way to spot flipped faces.
-
 **Show Individual Origin Gizmos**
 :   On by default. With [Individual Origins](transform.md#individual-origins) on, draws a small XYZ gizmo at the center of each selected vertex, edge or face, along the axes it moves, turns and scales on.
 

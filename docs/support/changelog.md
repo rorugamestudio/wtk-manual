@@ -13,6 +13,8 @@ What changed in each World Toolkit release, newest first.
 !!! warning "Upgrading from v0.0.7"
     - **Origin** **Individual** is now the **Individual Origins** toggle, in the **Pivot Position** card and overlay: a pivot saved as **Individual** comes back as **Center** with **Individual Origins** on, and ++z++ cycles **Center** and **Custom**. Vertices shared by the elements no longer go to the average of where each element takes them, but where the elements' planes meet, so connected faces stay flat. See [Individual Origins](../modelling/transform.md#individual-origins).
     - The **Ruler** snapping option no longer snaps by itself: it makes the rulers count as mesh geometry for the other modes. Turn on **Vertex** for their ends, centers and crossings, **Edge Center** for their middles and **Edge** for anywhere along them; each uses its own tolerance, and the Ruler **Tolerance** is gone. See [Snapping](../modelling/transform.md#snapping).
+    - **Show Face Orientation** moved from the Modelling Settings (**Misc**) to the **Face Orientation** button of the Modelling Edit toolbar, and keeps its value. See [Face Orientation](../modelling/selection.md#face-orientation).
+    - In UV editing, the Scene view's **Rect** tool covers the texture tile under the selection instead of the selection's extent, and **Tiles U** / **Tiles V** in **Rect Options** set how many tiles it covers. See [UVs](../modelling/uvs.md).
 
 ### :wtk-modelling: Modelling (Editable Mesh)
 
@@ -20,7 +22,10 @@ What changed in each World Toolkit release, newest first.
 - A small XYZ gizmo marks each element's own center and axes while **Individual Origins** is on; **Show Individual Origin Gizmos** in the Modelling Settings (**Misc**) hides it. See [Misc](../modelling/settings.md#misc)
 - **Exploded Faces**, below **X-Ray** in the Modelling Edit toolbar: the selected meshes are shown with each face moved along its normal, the faces turned away from the camera in red, so hidden, overlapping and flipped faces stand out. Its arrow sets the **Distance**. See [Exploded Faces](../modelling/selection.md#exploded-faces)
 - **Textureless**, below **Exploded Faces**: the selected meshes in one color, without their textures, shaded by a light that follows the camera. Its arrow sets the **Color** and **Flat Faces**. With **Exploded Faces** or **X-Ray** on, they take its color too. See [Textureless](../modelling/selection.md#textureless)
-- **X-Ray**, **Exploded Faces** and **Textureless** are grouped together at the top of the Modelling Edit toolbar, and **X-Ray** has an icon instead of the **XR** label. See [X-Ray](../modelling/selection.md#x-ray)
+- **X-Ray**, **Exploded Faces**, **Textureless** and **Face Orientation** are grouped together at the top of the Modelling Edit toolbar, and **X-Ray** has an icon instead of the **XR** label. See [X-Ray](../modelling/selection.md#x-ray)
+- **Connected Faces**, after **Faces** in the Modelling Edit toolbar (++4++): a face you click or box selects every face connected to it in the mesh, like the UV mode's **Connected 3D**. See [Component modes](../modelling/selection.md#component-modes)
+- The UV **Rect** tool in the Scene view covers the texture tile under the selection, whatever the **Orient**, and **Tiles U** / **Tiles V** in **Rect Options** work again: they widen it to more tiles toward +U and +V. See [UVs](../modelling/uvs.md)
+- ++shift++ keeps the proportions while you scale with the **Rect** tool, in the Scene view and the UV View.
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
 
 ### :lucide-ruler: Rulers

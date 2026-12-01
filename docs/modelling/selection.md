@@ -15,6 +15,9 @@ Pick the component type in the **Modelling Edit** toolbar in the Scene view, or 
 | ++1++ | :wtk-select-vertex: Vertices |
 | ++2++ | :wtk-select-edge: Edges |
 | ++3++ | :wtk-select-face: Faces |
+| ++4++ | :wtk-modelling: Connected Faces |
+
+**Connected Faces** works like **Faces**, but a face you click or box selects every face connected to it through the mesh's edges: a whole separate piece of the mesh at once, like the UV mode's **Connected 3D**. The selection is made of faces, so everything that works on faces works on it. Double-clicks don't apply in this mode.
 
 Choosing a component mode switches Unity's tool context to **WTK: Editable Mesh**, where clicks select components instead of objects. ++m++ in the Scene view switches to it too, in the current mode, when an editable mesh is selected (see [Editing in the Scene view](index.md#editing-in-the-scene-view)).
 
@@ -58,7 +61,7 @@ A double-click selects a whole group of components at once. What it selects depe
 - **Path Diagonal** in the **Topology** tab ([Advanced Selection](#advanced-selection)) also applies to vertex and face paths made by double-clicking. Edge paths always follow the edges.
 
 !!! info "Selecting UV islands from the Scene view"
-    When the **Modelling Edit** toolbar shows its UV controls and the UV selection mode is **Islands** or **Connected 3D** (see [UVs](uvs.md#selecting-uvs)), clicking a face in the Scene view selects its whole island, and face double-clicks don't apply.
+    When the **Modelling Edit** toolbar shows its UV controls and the UV selection mode is **Islands** or **Connected 3D** (see [UVs](uvs.md#selecting-uvs)), clicking a face in the Scene view selects its whole island, and face double-clicks don't apply. **Connected Faces** does the same with the topology controls.
 
 ### :lucide-box-select: Box selection rules
 
@@ -156,7 +159,7 @@ For whole objects, the **Mesh** card has:
 
 ## :wtk-x-ray: X-Ray
 
-The views of the selected meshes are grouped at the top of the Modelling Edit toolbar: :wtk-x-ray: **X-Ray**, :wtk-exploded-faces: **Exploded Faces** and :wtk-textureless: **Textureless**. Each one is its own toggle, so you can turn on several at once.
+The views of the selected meshes are grouped at the top of the Modelling Edit toolbar: :wtk-x-ray: **X-Ray**, :wtk-exploded-faces: **Exploded Faces**, :wtk-textureless: **Textureless** and :wtk-face-orientation: **Face Orientation**. Each one is its own toggle, so you can turn on several at once.
 
 The **X-Ray** button turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
 
@@ -212,3 +215,7 @@ It works with the other views:
 - With **X-Ray**, the see-through meshes take the Textureless color, shaded, instead of the X-Ray blue.
 
 Like the other views, Textureless only shows while you're editing a mesh, and it stays on until you turn it off.
+
+## :wtk-face-orientation: Face Orientation
+
+The **Face Orientation** button, the last of the views, draws the visible faces blue when you see them from the front and red when you see them from the back: a quick way to spot flipped faces. It stays on until you click it again.
