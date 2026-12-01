@@ -144,6 +144,8 @@ When several copies of a vertex or edge sit on the same spot (split corners, fac
 
 While you drag one arrow of the **Move** handle, snapping only moves the selection along that arrow's axis; a plane handle snaps along its two axes.
 
+The **Rect** tool snaps too, in the Scene view, when editing vertices, edges and faces and when editing UVs: the handle you drag lands on the snap target, seen on the rect's plane. Drag the center to move the rect onto a target, or a corner or a side to stretch the rect to it. The rotation handle doesn't snap; hold ++ctrl++ to turn it in steps. When nothing is in reach, ++ctrl++ still moves and scales in steps.
+
 ### :lucide-arrow-down-to-dot: Projected snaps
 
 With **Ruler** on, **Projected Edge** projects onto rulers too: a line ruler like an edge (its whole line), a circle or an arc onto its whole circle. Where the circle offers two places to land, the snap takes the one on the part of the curve under the cursor, and the rest of an arc's circle shows dashed.
