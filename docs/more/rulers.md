@@ -45,6 +45,8 @@ The ruler under the pointer shows its measurements, also when you aren't editing
 
 A line's angle is measured in its group's space: degrees from the group's X axis about its Y axis, turning the way a Y rotation does (0 along +X, 90 along -Z). Finite lines have a short tick through each end, and arcs draw their radii from the center to both ends.
 
+A group's **Offset** draws its finite lines away from the points they measure, by that many pixels whatever the zoom, with ticks that reach back to the points, so the ruler doesn't cover what it measures. It goes to the side the group's up axis points to on screen, and a negative offset to the other side. You pick the ruler along the line and its ticks, while its points and the snapping stay where the ruler measures. New groups start at 20 and groups saved by earlier versions at 0.
+
 ## :wtk-ruler-edit: Editing rulers
 
 **Edit Rulers** is a tool like Unity's **Create Spline**: it sits in the **Tools** overlay of every tool context, and switching to it keeps the context you're in (GameObjects, **WTK: Editable Mesh**, **WTK: Splines**...). While it's on:
@@ -72,6 +74,7 @@ Outside this tool, rulers only change through their [Ruler Group](#ruler-group-c
 | **Visible** | Draws the group's rulers and snaps to them. Off, they're kept but hidden. |
 | **Size**, **Angle** | Always show the rulers' sizes and angles, not only on the ruler under the pointer. |
 | **Dashed** | Draws the group's rulers dashed instead of solid. |
+| **Offset** | How far from their points the group's finite lines are drawn, in pixels, from -200 to 200. See [Measurements](#measurements). |
 | Trash | Deletes the group and its rulers (its GameObject too, when it holds nothing else). |
 | Select | Selects the group's GameObject and pings it in the Hierarchy. |
 
@@ -81,7 +84,7 @@ Open a group to list its rulers: each shows its number and kind, and fields for 
 
 A **Ruler Group** holds rulers in its own local space, so moving, turning or scaling its object moves its rulers with it. Add one with **New Group** in the list, or with **Add Component > World Toolkit > Ruler Group**. Its GameObject is tagged **EditorOnly**.
 
-**Color**, **Visible**, **Always Show Measurements**, **Dashed**, **Always Show Angle**
+**Color**, **Visible**, **Always Show Measurements**, **Dashed**, **Always Show Angle**, **Line Offset**
 :   The same options as in the [Ruler Groups](#ruler-groups) list.
 
 **Rulers**
