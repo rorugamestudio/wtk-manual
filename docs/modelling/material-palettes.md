@@ -45,6 +45,8 @@ Right-click a material for **Use for New Meshes**, which makes it the **Material
 
 Click a material to see it in the inspection panel, which works like Unity's own material preview. **Inspect**, in the toolbar, shows and hides the panel; it sits beside the grid in a wide window and below it in a tall one.
 
+To make the preview larger or smaller, drag its title bar when the panel is below the grid, or the border between them when it is beside it. The window remembers a size for each.
+
 The buttons in the panel's title bar, from left to right:
 
 **Animate**
