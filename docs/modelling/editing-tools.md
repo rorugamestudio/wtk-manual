@@ -334,6 +334,7 @@ The **Materials** section lists the mesh's material slots.
 - **Assign** gives the slot's material to the selected faces.
 - **Select** adds the faces that use that slot to the selection.
 - **Delete** removes the slot.
+- **Open Material Palettes** opens the [Material Palettes](material-palettes.md) window, to pick materials from sets you put together, inspect them in 3D and apply them.
 
 !!! tip "Drag and drop"
     In face mode, drag a material from the Project window onto one of the selected faces in the Scene view to give it to all the selected faces. While it's over them, the selected faces show the material, only the outline of the selection stays drawn, and *Assign (material) to selection* appears by the cursor; drop to apply it.

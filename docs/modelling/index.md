@@ -100,6 +100,12 @@ Many tools also show an options panel in the Scene view (for example **Extrude O
 
     Automatic UVs, the UV View, seams, layout, projection and lightmap UVs.
 
+-   :wtk-materials:{ .lg .middle } **[Material Palettes](material-palettes.md)**
+
+    ---
+
+    Sets of materials to switch between, inspect in 3D and give to faces and objects.
+
 -   :wtk-component-boolean-stack:{ .lg .middle } **[Booleans](booleans.md)**
 
     ---

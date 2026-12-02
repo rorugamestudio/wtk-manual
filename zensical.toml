@@ -26,6 +26,7 @@ nav = [
     { "Transform" = "modelling/transform.md" },
     { "Editing Tools" = "modelling/editing-tools.md" },
     { "UVs" = "modelling/uvs.md" },
+    { "Material Palettes" = "modelling/material-palettes.md" },
     { "Booleans" = "modelling/booleans.md" },
     { "Decals" = "modelling/decals.md" },
     { "Modelling Settings" = "modelling/settings.md" },
