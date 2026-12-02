@@ -42,6 +42,8 @@ What changed in each World Toolkit release, newest first.
 - **Use snapping outside Edit Mode**: objects dragged with the **Move** tool hold on to the snap target while you drag, instead of jumping to it when you release the mouse, and no longer snap to their own colliders, spline knots and rulers. See [Snapping](../modelling/transform.md#snapping)
 - **Separate** (and **Extract** on a Smart Surface) leaves the new object only the materials its faces use, instead of every material of the original. See [Combining and splitting objects](../modelling/editable-meshes.md#combining-and-splitting-objects)
 - Redoing **Separate** takes the faces out of the original again. It brought the new object back and left the faces in the original too
+- **Separate** on several selected objects leaves every new object selected, instead of only the last one
+- **Join Surfaces** keeps the materials where the Smart Surfaces overlap. A piece made with **Extract** or **Separate** and joined back lost its materials, or got back the old ones if you had changed them, and the area two surfaces with the same material share took the first one. See [Splitting and joining surfaces](../modelling/smart-surfaces.md#splitting-and-joining-surfaces)
 - **Delete Unused Materials** is also in the **Materials** section, below **Add Material**. See [Materials](../modelling/editing-tools.md#materials)
 
 ### :lucide-ruler: Rulers
