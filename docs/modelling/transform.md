@@ -124,19 +124,21 @@ With components selected, **Drop to Ground** (++alt+shift+d++) moves every verte
 
 Press ++shift+v++ to turn snapping on or off. The :wtk-snap: **Snapping** overlay in the Scene view (its title reads **Snapping: On** or **Snapping: Off**) sets what the selection snaps to and how close it has to be. The same options are in the **Snapping** section of the [Modelling settings](settings.md#snapping), for the Scene view and for the UV View.
 
+The :wtk-toolbar-expand: arrow button after the overlay's toggle shows every option as a toggle in the toolbar, with the icons below, so you turn the snap modes on and off from there; the same button hides them again. The options panel, with tolerances and the rest, still opens from the arrow next to the magnet. The UV View's toolbar has the button too, with its own modes, and each view remembers whether they show.
+
 | Option | What it does |
 |---|---|
 | **Activate Snapping** | Turns all the chosen snap modes on or off at once, without changing them. Same as ++shift+v++. |
-| **Snap To Selected Only** | Only uses the selected objects as snap targets. |
-| **Use snapping outside Edit Mode** | Allows snapping while using tools outside their main edit mode. |
-| **Grid** | Snaps to the grid, every **Grid Size**. |
-| **Vertex**, **Edge**, **Face Surface** | Snaps to vertices, to edges, or to any point on a face. |
-| **Edge Center**, **Face Center** | Snaps to the middle of edges and faces. |
-| **Spline Knot** | Snaps to spline knots. |
-| **Ruler** | Uses the [rulers](../more/rulers.md) shown as if they were mesh geometry, snapped to by the other modes: their lines, circles and arcs are edges (**Edge**, **Projected Edge**), their ends, centers and crossings are vertices (**Vertex**, and ++v++), and the middles of lines and arcs are edge centers (**Edge Center**). On its own it snaps to nothing, and it has no tolerance of its own. |
-| **Increment** | Moves in fixed steps. |
-| **Surface (Collider)** | Snaps to the colliders in the scene. |
-| **Projected Edge**, **Projected Face** | Snaps to visible edges or faces projected along an axis. **Automatic** follows the axis of the handle you drag, or the normal of a plane handle; dragging freely needs **X**, **Y** or **Z**. |
+| :wtk-snap-selected-only: **Snap To Selected Only** | Only uses the selected objects as snap targets. |
+| :wtk-snap-outside-edit: **Use snapping outside Edit Mode** | Allows snapping while using tools outside their main edit mode. |
+| :wtk-snap-grid: **Grid** | Snaps to the grid, every **Grid Size**. |
+| :wtk-snap-vertex: **Vertex**, :wtk-snap-edge: **Edge**, :wtk-snap-face-surface: **Face Surface** | Snaps to vertices, to edges, or to any point on a face. |
+| :wtk-snap-edge-center: **Edge Center**, :wtk-snap-face-center: **Face Center** | Snaps to the middle of edges and faces. |
+| :wtk-snap-spline-knot: **Spline Knot** | Snaps to spline knots. |
+| :wtk-ruler: **Ruler** | Uses the [rulers](../more/rulers.md) shown as if they were mesh geometry, snapped to by the other modes: their lines, circles and arcs are edges (**Edge**, **Projected Edge**), their ends, centers and crossings are vertices (**Vertex**, and ++v++), and the middles of lines and arcs are edge centers (**Edge Center**). On its own it snaps to nothing, and it has no tolerance of its own. |
+| :wtk-snap-increment: **Increment** | Moves in fixed steps. |
+| :wtk-snap-surface: **Surface (Collider)** | Snaps to the colliders in the scene. |
+| :wtk-snap-projected-edge: **Projected Edge**, :wtk-snap-projected-face: **Projected Face** | Snaps to visible edges or faces projected along an axis. **Automatic** follows the axis of the handle you drag, or the normal of a plane handle; dragging freely needs **X**, **Y** or **Z**. |
 
 Most modes have a **Tolerance**: how close the cursor has to get before that target catches it. The UV View has fewer modes: the UV grid, vertices, edges, and edge and face centers.
 
