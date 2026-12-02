@@ -74,6 +74,7 @@ Faces that the copies add where the surface didn't reach before carry on the fac
 **Connect** in the **Topology** tab keeps edges between points, so the faces always run along them: a ridge, the edge of a path, a line the surface must follow.
 
 - With points selected, it joins them in a line from one end of the selection to the other, whatever order you picked them in.
+- **Vertex Path** joins the selected points in the order you clicked them instead, and the last one to the first when the others are joined already. Points selected with a box or **Select All** join as with **Connect**.
 - With edges selected, every face with two of the selected edges gets a new edge between them, as Connect does across a ring of faces. Each selected edge gets **Segments** new points, placed by **Slide** and **Pinch** (see [Connect options](editing-tools.md#connect-options)), and the new edges are selected.
 
 **Disconnect** in the panel lets the selected points join freely again. A connected edge that would cross the border or the outline of a hole is left out, and the inspector warns about it.

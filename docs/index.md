@@ -96,7 +96,7 @@ World Toolkit is a set of world-building tools for Unity: model meshes in the Sc
 <tr markdown><td markdown>:wtk-select: [Selection](modelling/selection.md)</td><td>Vertex, edge and face modes, loops, rings, paths, grow and shrink, filters, hiding, X-Ray, Exploded Faces, Textureless and Face Orientation.</td></tr>
 <tr markdown><td markdown>:wtk-transform-options: [Transform](modelling/transform.md)</td><td>Pivot and orientation modes, proportional editing, typed values, and extrude while you drag.</td></tr>
 <tr markdown><td markdown>:wtk-modify-extrude: [Editing tools](modelling/editing-tools.md#tools-with-options)</td><td>Extrude, Inset, Bevel, Bridge, Merge, Knife, Slide and Subdivide, previewed before you apply them.</td></tr>
-<tr markdown><td markdown>:wtk-topology: [Topology](modelling/editing-tools.md#modify)</td><td>Connect, dissolve, triangulate, poke, fill, grid fill, rip, separate, merge meshes and more.</td></tr>
+<tr markdown><td markdown>:wtk-topology: [Topology](modelling/editing-tools.md#modify)</td><td>Connect, vertex path, dissolve, triangulate, poke, fill, grid fill, rip, separate, merge meshes and more.</td></tr>
 <tr markdown><td markdown>:lucide-waves: [Deformation](modelling/editing-tools.md#deformation)</td><td>Smooth, relax, shrink, fatten, push and pull vertices.</td></tr>
 <tr markdown><td markdown>:wtk-shape-freeform: [Shapes](modelling/editing-tools.md#shapes)</td><td>Cut freeform strokes, lines, ellipses and rectangles into the faces, like a stencil.</td></tr>
 <tr markdown><td markdown>:lucide-flip-horizontal-2: [Mirror and Subdivision Surface](modelling/editing-tools.md#mirror-and-subdivision-surface)</td><td>Mirror a mesh across its X, Y or Z plane, or smooth it by one subdivision level.</td></tr>

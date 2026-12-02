@@ -180,6 +180,7 @@ Clicking one of these buttons applies it right away with the current amount; its
 |---|---|
 | :wtk-modify-duplicate: **Duplicate** | Duplicates the selected components inside the same mesh. |
 | :wtk-modify-connect: **Connect** | Connects the selected vertices, or pairs of edges, with new edges across the face. See [Connect options](#connect-options). |
+| :wtk-modify-vertex-path: **Vertex Path** | Joins the selected vertices with edges, in the order you clicked them, cutting across the faces between them. See [Vertex Path](#vertex-path). |
 | :wtk-modify-merge-meshes: **Merge Meshes** | Merges the selected objects into the active one. |
 | :wtk-modify-separate: **Separate** | Moves the selected faces into a new object. |
 | :wtk-modify-rip: **Rip** | Tears the selection open, so it can be pulled apart. In face mode the button reads **Extract**: the faces are detached as their own island. |
@@ -210,6 +211,18 @@ In edge mode, Connect cuts every face that has two selected edges, from one edge
 :   The gap between the outer edges and the new edges, from 0 to 1. 0.5 spaces them evenly, lower values push them out toward the outer edges and higher values gather them at the center. It needs at least two segments.
 
 In vertex mode the options don't apply: the selected vertices are joined by a single edge.
+
+### :wtk-modify-vertex-path: Vertex Path
+
+In vertex mode, click two or more vertices (with ++shift++ after the first) and click **Vertex Path**: each one is joined to the next, in the order you clicked them. Where the two don't share a face, the path cuts straight across the faces between them, adding a vertex on every edge it crosses. Edges that already run along the way are used as they are.
+
+- The edges of the path are selected, in edge mode. The vertices stay selected too: press ++1++ to go back to them.
+- When every vertex is already joined to the next, **Vertex Path** joins the last one to the first. To close a path, go back to its vertices and use the tool again.
+- Separate pieces of mesh, in one object or several, each get a path of their own, through their own vertices.
+- Vertices selected with a box, **Select All** or any other selection tool have no order, so a piece with any of them is connected as [Connect](#connect-options) does: every pair that shares a face. Two vertices need no order, and always get a path.
+- Hidden faces are not cut. A message tells you when there is no straight way between two vertices, for example across a gap.
+
+On a [Smart Surface](smart-surfaces.md#connecting-points) the path keeps edges between its points instead of cutting faces.
 
 ### :lucide-scissors: Boolean (Destructive)
 
