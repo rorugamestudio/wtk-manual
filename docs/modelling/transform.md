@@ -76,6 +76,28 @@ You can also press ++d++ in the Scene view to edit the pivot, starting from wher
 :wtk-proportional-2-axis: **Proportional 2-Axis Scaling**
 :   A toolbar toggle. When you drag one of the **Scale** tool's plane handles, which scale two axes at once, both axes scale by the same amount.
 
+## :lucide-square-dashed: Rect tool
+
+The **Rect** tool frames the selected vertices, edges or faces with a rect on the **X** and **Y** axes of **Orient**: set it to **Normal** for a rect that lies on the selected faces. When editing UVs the rect works on the texture tile instead, see [UVs](uvs.md#the-uv-pivot-in-the-scene-view).
+
+| Drag | What it does |
+|---|---|
+| A corner or a side | Scales away from the opposite corner or side. Hold ++shift++ to keep the proportions. Hold ++alt++ once the drag has started to scale from the **Pivot Anchor** instead (pressed before, it orbits the view). |
+| Inside the rect | Moves the selection. A click there still selects the component under the cursor; start a box selection outside the rect. |
+| The circle | Moves the **Pivot Anchor** anywhere in the rect, without changing the selection. |
+| The handle above the rect | Rotates around the **Pivot Anchor**. |
+
+++esc++ cancels the drag.
+
+Two fields in the Scene view, below the rect and to its left, show the size of the selection along **X** and **Y**, in world units. Type a size and press ++enter++ to scale the selection to it, around the **Pivot Anchor**. A side with no size, such as the width of a vertical edge, can't be typed.
+
+**Pivot Anchor**
+:   In the **Rect Options** overlay. Where the circle is on the rect, from 0 to 1: **X** from the left to the right and **Y** from the bottom to the top, as seen from the side the selection faces. 0.5 and 0.5, the center, by default. It's kept from one selection to the next.
+
+When the circle is on a corner or on the middle of a side, drag right on it to move the pivot, or just beside it to take the handle under it.
+
+While you drag, [snapping](#snapping) and ++ctrl++ work as described there.
+
 ## :wtk-transform-numeric: Numeric Transform
 
 Type exact values instead of dragging:
@@ -148,7 +170,7 @@ While you drag one arrow of the **Move** handle, snapping only moves the selecti
 
 With **Use snapping outside Edit Mode** on, whole objects snap as you drag them with the **Move** tool: their pivot stays on the target until the cursor leaves it, and releasing the mouse keeps them where you see them. Dragged objects don't snap to themselves: their own meshes, colliders, spline knots and rulers are left out.
 
-The **Rect** tool snaps too, in the Scene view, when editing vertices, edges and faces and when editing UVs: the handle you drag lands on the snap target, seen on the rect's plane. Drag the center to move the rect onto a target, or a corner or a side to stretch the rect to it. Like **Move**, it leaves out the components you are moving; when editing UVs nothing moves in 3D, so it snaps to the selected faces' own vertices and edges too, and you can fit the rect, and the UVs with it, to a selected face. The rotation handle doesn't snap; hold ++ctrl++ to turn it in steps. When nothing is in reach, ++ctrl++ still moves and scales in steps.
+The **Rect** tool snaps too, in the Scene view, when editing vertices, edges and faces and when editing UVs: the handle you drag lands on the snap target, seen on the rect's plane. Drag a corner or a side to stretch the rect to a target. To move it onto one, drag inside the rect when editing vertices, edges and faces: the **Pivot Anchor**'s circle is what lands on the target; when editing UVs, drag the center. The circle itself snaps too as you drag it, also to the vertices and edges of the selection, and ++ctrl++ puts it on the nearest corner, side middle or center of the rect. Like **Move**, it leaves out the components you are moving; when editing UVs nothing moves in 3D, so it snaps to the selected faces' own vertices and edges too, and you can fit the rect, and the UVs with it, to a selected face. The rotation handle doesn't snap; hold ++ctrl++ to turn it in steps. When nothing is in reach, ++ctrl++ still moves and scales in steps.
 
 ### :lucide-arrow-down-to-dot: Projected snaps
 
