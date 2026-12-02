@@ -39,6 +39,7 @@ What changed in each World Toolkit release, newest first.
 - ++ctrl+z++ removes a duplicated or pasted Editable Mesh in one step, and redo brings it back. With its data in the `<SceneName>_Meshes` folder, or after editing a duplicate, undo got stuck on "Make Editable Mesh Unique" and redo was lost; undoing a change of the source `.emesh` got stuck the same way
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
 - With **Show Object Pivot** off, moving or rotating an object's pivot shows it for a moment, fading out, so you see where it went. See [Object pivot](../modelling/transform.md#object-pivot)
+- **Use snapping outside Edit Mode**: objects dragged with the **Move** tool hold on to the snap target while you drag, instead of jumping to it when you release the mouse, and no longer snap to their own colliders, spline knots and rulers. See [Snapping](../modelling/transform.md#snapping)
 
 ### :lucide-ruler: Rulers
 

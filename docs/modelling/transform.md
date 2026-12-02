@@ -146,6 +146,8 @@ When several copies of a vertex or edge sit on the same spot (split corners, fac
 
 While you drag one arrow of the **Move** handle, snapping only moves the selection along that arrow's axis; a plane handle snaps along its two axes.
 
+With **Use snapping outside Edit Mode** on, whole objects snap as you drag them with the **Move** tool: their pivot stays on the target until the cursor leaves it, and releasing the mouse keeps them where you see them. Dragged objects don't snap to themselves: their own meshes, colliders, spline knots and rulers are left out.
+
 The **Rect** tool snaps too, in the Scene view, when editing vertices, edges and faces and when editing UVs: the handle you drag lands on the snap target, seen on the rect's plane. Drag the center to move the rect onto a target, or a corner or a side to stretch the rect to it. Like **Move**, it leaves out the components you are moving; when editing UVs nothing moves in 3D, so it snaps to the selected faces' own vertices and edges too, and you can fit the rect, and the UVs with it, to a selected face. The rotation handle doesn't snap; hold ++ctrl++ to turn it in steps. When nothing is in reach, ++ctrl++ still moves and scales in steps.
 
 ### :lucide-arrow-down-to-dot: Projected snaps
