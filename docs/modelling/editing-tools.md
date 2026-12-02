@@ -111,6 +111,10 @@ Cuts new edges across faces by hand.
 - Press ++enter++ or **right-click** to apply the cut.
 - ++backspace++ removes the last point, ++esc++ cancels.
 
+Two points in a row don't have to be on the same face: the cut follows the surface from one to the other, through every visible face between them. Faces turned away from the view, hidden faces and, with **Selected Only**, unselected faces are not cut, so when the way between the points goes through one of them the cut only reaches part of the way.
+
+The two points can also be on sides of the mesh that meet without sharing vertices, as where the long edge of a face runs past a vertex of its neighbours. A cut that ends on that vertex goes through it and joins the two sides there; the seam keeps its hard look.
+
 A cut that stops inside a face leaves its edges embedded in that face: they belong to the face but don't split it, so they aren't loose geometry, and **Mesh Stats** counts them as **Malformed**. A later cut can start or end on their inner vertex (with vertex snapping), going through it rather than beside it. As soon as the embedded edges and the new cut together run from one side of the face to another, the face splits along them; parts that still stop inside it stay embedded in it. [Connect](#connect-options) can link such a vertex to the face's corners too. Other tools that rebuild the mesh keep these edges embedded in their face.
 
 **Selected Only**
