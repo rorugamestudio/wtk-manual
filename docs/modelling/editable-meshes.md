@@ -97,7 +97,7 @@ Moves the faces in its scope to give them a thickness. Their UVs, colors, normal
 In the **Topology** tab, under **Modify**:
 
 - :wtk-modify-merge-meshes: **Merge Meshes** merges the selected Editable Mesh objects into the active one. With two or more of them selected, it's also in the **EditableMesh** menu when you right-click in the Scene view while you aren't editing a mesh, and in the component's menu in the Inspector. Meshes made by a generator take no part until you make them editable.
-- :wtk-modify-separate: **Separate** moves the selected faces into a new Editable Mesh object.
+- :wtk-modify-separate: **Separate** moves the selected faces into a new Editable Mesh object. The new object keeps only the material slots those faces use; the original keeps all of its own.
 
 ## :lucide-file-box: Mesh data and .emesh files
 

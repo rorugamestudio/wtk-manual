@@ -40,6 +40,9 @@ What changed in each World Toolkit release, newest first.
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
 - With **Show Object Pivot** off, moving or rotating an object's pivot shows it for a moment, fading out, so you see where it went. See [Object pivot](../modelling/transform.md#object-pivot)
 - **Use snapping outside Edit Mode**: objects dragged with the **Move** tool hold on to the snap target while you drag, instead of jumping to it when you release the mouse, and no longer snap to their own colliders, spline knots and rulers. See [Snapping](../modelling/transform.md#snapping)
+- **Separate** (and **Extract** on a Smart Surface) leaves the new object only the materials its faces use, instead of every material of the original. See [Combining and splitting objects](../modelling/editable-meshes.md#combining-and-splitting-objects)
+- Redoing **Separate** takes the faces out of the original again. It brought the new object back and left the faces in the original too
+- **Delete Unused Materials** is also in the **Materials** section, below **Add Material**. See [Materials](../modelling/editing-tools.md#materials)
 
 ### :lucide-ruler: Rulers
 

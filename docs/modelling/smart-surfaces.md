@@ -100,10 +100,10 @@ Shading tools (flat faces, hard edges) aren't available: a Smart Surface is shad
 ## :lucide-combine: Splitting and joining surfaces
 
 **Extract**
-:   Moves the selected faces, or the triangles between the selected points, into a new Smart Surface bordered by their outline. In the original surface they're hidden, so **Join Surfaces** can put them back. Hidden faces selected with them (by their dots) go along as holes and keep the faces around them in one surface. A patch made of pieces that only touch at corners gives a surface per piece. :wtk-modify-separate: **Separate** in the **Topology** tab does the same on a Smart Surface.
+:   Moves the selected faces, or the triangles between the selected points, into a new Smart Surface bordered by their outline. In the original surface they're hidden, so **Join Surfaces** can put them back. Hidden faces selected with them (by their dots) go along as holes and keep the faces around them in one surface. A patch made of pieces that only touch at corners gives a surface per piece. Each new surface has only the materials its faces use, hidden ones included. :wtk-modify-separate: **Separate** in the **Topology** tab does the same on a Smart Surface.
 
 **Copy**
-:   Like **Extract**, but the original surface stays whole.
+:   Like **Extract**, but the original surface stays whole and the new one has all of its materials.
 
 **To Mesh**
 :   Copies the selected faces into a new, ordinary editable mesh.

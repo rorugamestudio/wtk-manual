@@ -182,7 +182,7 @@ Clicking one of these buttons applies it right away with the current amount; its
 | :wtk-modify-connect: **Connect** | Connects the selected vertices, or pairs of edges, with new edges across the face. See [Connect options](#connect-options). |
 | :wtk-modify-vertex-path: **Vertex Path** | Joins the selected vertices with edges, in the order you clicked them, cutting across the faces between them. See [Vertex Path](#vertex-path). |
 | :wtk-modify-merge-meshes: **Merge Meshes** | Merges the selected objects into the active one. |
-| :wtk-modify-separate: **Separate** | Moves the selected faces into a new object. |
+| :wtk-modify-separate: **Separate** | Moves the selected faces into a new object, with only the materials they use. |
 | :wtk-modify-rip: **Rip** | Tears the selection open, so it can be pulled apart. In face mode the button reads **Extract**: the faces are detached as their own island. |
 | :wtk-modify-rip-fill: **Rip Fill** | Tears the selection open and fills simple gaps. |
 | :wtk-modify-dissolve-vertices: **Dissolve Verts** | Removes the selected vertices but keeps the surrounding faces. |
@@ -347,6 +347,7 @@ The **Materials** section lists the mesh's material slots.
 - **Assign** gives the slot's material to the selected faces.
 - **Select** adds the faces that use that slot to the selection.
 - **Delete** removes the slot.
+- **Delete Unused Materials** removes the slots no face uses; hidden faces count as using theirs. It's also in the **Modify Cleanup** section.
 - **Open Material Palettes** opens the [Material Palettes](material-palettes.md) window, to pick materials from sets you put together, inspect them in 3D and apply them.
 
 !!! tip "Drag and drop"
