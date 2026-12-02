@@ -105,6 +105,9 @@ The snapping options, in two groups: **Scene View** and **UV View**. They're the
 **Texture Drop Shader**
 :   The shader of the material made when you drop a texture on selected faces (see [Materials](editing-tools.md#materials)), with the texture as its main texture. **None**, the default, uses the render pipeline's default shader: **Lit** in URP and HDRP, **Standard** in the Built-in pipeline.
 
+**Texture Drop Save In**
+:   Where that material is saved. **Texture's Folder**, the default, is next to the texture. **Nearest Materials Folder** is a folder called `Materials` in the texture's folder or in the closest folder above it that has one; without any, it's next to the texture. Textures in read-only packages get theirs in `Assets/Materials`.
+
 ## :lucide-hard-drive: Scene Meshes
 
 Where the editable mesh data is stored.

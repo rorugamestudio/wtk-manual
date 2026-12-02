@@ -339,7 +339,9 @@ The **Materials** section lists the mesh's material slots.
 !!! tip "Drag and drop"
     In face mode, drag a material from the Project window onto one of the selected faces in the Scene view to give it to all the selected faces. While it's over them, the selected faces show the material, only the outline of the selection stays drawn, and *Assign (material) to selection* appears by the cursor; drop to apply it.
 
-    You can drag a texture the same way. Dropping it makes a new material with the texture as its main texture (**Base Map** in URP and HDRP, **Albedo** in Standard), saves it next to the texture (in `Assets/Materials` when the texture is in a read-only package) and gives it to the selected faces. While it's over them, the selected faces show the texture and *Assign new material with (texture) to selection* appears by the cursor. Each drop makes a new material, even for a texture dropped before. The material's shader is the **Texture Drop Shader** of the [Modelling Settings](settings.md#misc). Undoing the drop gives the faces their material back but keeps the new material file.
+    You can drag a texture the same way. Dropping it makes a new material with the texture as its main texture (**Base Map** in URP and HDRP, **Albedo** in Standard), saves it and gives it to the selected faces. While it's over them, the selected faces show the texture and *Assign material with (texture) to selection* appears by the cursor. The material's shader and where it is saved are the **Texture Drop Shader** and **Texture Drop Save In** of the [Modelling Settings](settings.md#misc).
+
+    When the project already has materials with that main texture, the drop asks which one to use: a list by the cursor shows them, with **Create New Material** below. Press ++esc++ or click elsewhere to drop nothing. Undoing the drop gives the faces their material back but keeps the new material file.
 
 ## :lucide-search: Modelling Tools search
 

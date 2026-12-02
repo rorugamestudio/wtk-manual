@@ -21,7 +21,7 @@ You can also make a palette from the Project window, with **Create > World Toolk
 ## :lucide-plus: Filling a palette
 
 - Drag materials from the Project window into the grid, where you want them, or onto a palette's tab.
-- Drag a texture to add a new material made from it. It's the same material as when you [drop a texture on faces](editing-tools.md#materials), saved next to the texture.
+- Drag a texture to add a material made from it, the same as when you [drop a texture on faces](editing-tools.md#materials): when the texture already has materials, you pick one of them or make a new one. With several textures, you choose between the materials they already have and new ones.
 - **Palette > Add Materials of the Selection** adds the materials of the selected objects and their children, and the ones selected in the Project window.
 
 A palette holds each material once: adding one it already has selects it instead. Drag a material inside the grid to move it, and press ++delete++ to take it out of the palette (the material stays in the project). **Palette > Remove Missing Materials** takes out the entries whose material was deleted.
@@ -43,15 +43,28 @@ Right-click a material for **Use for New Meshes**, which makes it the **Material
 
 ## :lucide-search: Inspecting a material
 
-Click a material to see it in the inspection panel. **Inspect**, in the toolbar, shows and hides the panel; it sits beside the grid in a wide window and below it in a tall one.
+Click a material to see it in the inspection panel, which works like Unity's own material preview. **Inspect**, in the toolbar, shows and hides the panel; it sits beside the grid in a wide window and below it in a tall one.
+
+The buttons in the panel's title bar, from left to right:
+
+**Animate**
+:   Keeps the view rendering, so materials that move with time, such as water or scrolling textures, are seen moving. It pauses while Unity is in the background.
+
+**Shape**
+:   Goes to the next shape: sphere, cube, cylinder, torus, capsule and plane. Right-click it for the list.
+
+**Lights**
+:   One light or two.
+
+**Reflections**
+:   What the material reflects: **None**, **Scene Sky** (the open scene's) or one of the scene's baked reflection probes. Metals look black with **None**.
+
+The menu at the end has **Reset View**, which turns the shape and the light back and undoes the zoom.
 
 | Action | What it does |
 | --- | --- |
 | Drag | Turns the shape. |
 | Drag with the right button, or with ++shift++ | Turns the light. A yellow dot shows where it comes from. |
 | Scroll | Zooms. |
-| **Reset View** | Turns the shape and the light back, and undoes the zoom. |
-
-The buttons below the view pick the shape: sphere, cube, cylinder, torus, capsule or plane. **Animate** keeps the view rendering, so materials that move with time, such as water or scrolling textures, are seen moving. It pauses while Unity is in the background.
 
 **Apply** does the same as a double click, **New Meshes** uses the material for newly created meshes, and **Select** selects it in the Project window.
