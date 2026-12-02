@@ -27,6 +27,7 @@ What changed in each World Toolkit release, newest first.
 - The UV **Rect** tool in the Scene view covers the texture tile under the selection, whatever the **Orient**, and **Tiles U** / **Tiles V** in **Rect Options** work again: they widen it to more tiles toward +U and +V. See [UVs](../modelling/uvs.md)
 - ++shift++ keeps the proportions while you scale with the **Rect** tool, in the Scene view and the UV View.
 - The **Rect** tool snaps in the Scene view, for topology and UVs: the center, corner or side you drag lands on the snap target, as **Move** does; in UV editing the selected faces' own vertices and edges are targets too. See [Snapping](../modelling/transform.md#snapping)
+- **Normalize**, **U** and **V** fit each selected UV island to 0–1 on its own with **Individual Islands** on, in the **Normalize** card. See [Layout tools](../modelling/uvs.md#layout-tools)
 - The **Modelling Tools** menu (right-click in the Scene View or the UV View) shows each tool's icon beside its name, the same one it has in the Modelling panel and toolbars. See [Modelling Tools search](../modelling/editing-tools.md#modelling-tools-search)
 - With **Show Object Pivot** off, moving or rotating an object's pivot shows it for a moment, fading out, so you see where it went. See [Object pivot](../modelling/transform.md#object-pivot)
 
