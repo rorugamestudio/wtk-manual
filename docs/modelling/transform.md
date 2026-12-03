@@ -9,6 +9,19 @@ Move, rotate and scale the selected components with Unity's regular **Move**, **
 !!! tip "Extrude while you drag"
     In edge or face mode, hold ++shift++ when you start dragging a **Move**, **Rotate** or **Scale** handle: the selection is extruded first, and the new geometry follows the handle. Extrude and transform are a single undo step, and the **Move** tool shows the extruded distance in the Scene view.
 
+## :lucide-ruler: Transform preview
+
+While you drag the handle of the selected vertices, edges or faces, the Scene view shows how far it has gone since the drag started, with a ruler like the one of a ++shift++-extrude. It's the value the selection gets, snapping and **Lock on axis** included, and it goes away when you release the mouse.
+
+| Tool | What it shows |
+|---|---|
+| **Move** | The distance from where the handle started, in world units: `0.75 u`. |
+| **Rotate** | The angle turned, on an arc outside the handle: `-30°`. On the **X**, **Y** and **Z** rings it has the sign **Numeric Transform** would take, and counts past a full turn. |
+| **Scale** | The factor along each axis that scales: `×1.5`. Axes scaled by the same factor share one ruler. |
+| **Rect** | The distance, the angle or the factor, depending on what you drag. |
+
+It shows in topology editing. **Show Transform Preview**, in the Modelling Settings' [Misc](settings.md#misc), turns it off; the ruler of an extrude with ++shift++ and **Move** stays.
+
 ## :lucide-crosshair: Pivot and orientation
 
 Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/**Pivot** and **Global**/**Local** dropdowns, while a modelling transform tool is active.
@@ -110,7 +123,7 @@ Two fields in the Scene view, below the rect and to its left, show the size of t
 
 When the circle is on a corner or on the middle of a side, drag right on it to move the pivot, or just beside it to take the handle under it.
 
-While you drag, [snapping](#snapping) and ++ctrl++ work as described there.
+While you drag, [snapping](#snapping) and ++ctrl++ work as described there, and the [transform preview](#transform-preview) shows how far you've gone.
 
 ## :wtk-transform-numeric: Numeric Transform
 

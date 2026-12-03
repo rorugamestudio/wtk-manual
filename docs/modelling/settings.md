@@ -102,6 +102,9 @@ The snapping options, in two groups: **Scene View** and **UV View**. They're the
 **Show Individual Origin Gizmos**
 :   On by default. With [Individual Origins](transform.md#individual-origins) on, draws a small XYZ gizmo at the center of each selected vertex, edge or face, along the axes it moves, turns and scales on.
 
+**Show Transform Preview**
+:   On by default. While you drag the **Move**, **Rotate**, **Scale** or **Rect** handle of the selected vertices, edges or faces, shows the distance moved, the angle turned or the scale factor in the Scene view. See [Transform preview](transform.md#transform-preview).
+
 **Texture Drop Shader**
 :   The shader of the material made when you drop a texture on selected faces (see [Materials](editing-tools.md#materials)), with the texture as its main texture. **None**, the default, uses the render pipeline's default shader: **Lit** in URP and HDRP, **Standard** in the Built-in pipeline.
 
