@@ -71,6 +71,10 @@ What changed in each World Toolkit release, newest first.
 - **Infinite** lines reach the border of the view from every angle; in perspective they could end before it
 - Circles and arcs of a **Dashed** group show their dashes at every size; small ones looked solid
 
+### :lucide-bug: Bug fixes
+
+- **Preserve UVs** keeps the texture in place on every face of a crate-like mesh, whose faces each use the whole texture: faces that only shared a UV at a corner, or along an edge where the texture is mirrored, were kept together, so moving that corner stretched the texture on one of them. Faces stay joined only where their UVs continue from one to the other. See [Transform Options](../modelling/transform.md#transform-options)
+
 ## :lucide-tag: v0.0.7
 
 !!! warning "Upgrading from v0.0.6"
