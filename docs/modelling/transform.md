@@ -31,8 +31,8 @@ Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/*
 | Origin | Pivot |
 |---|---|
 | :wtk-pivot-origin-center: **Center** | The center of the whole selection. |
-| :wtk-pivot-origin-custom: **Custom** | A position you stored with **Set Custom**. |
 | :wtk-pivot-origin-last: **Last** | The center of the [last vertex, edge or face you clicked](#the-last-element). |
+| :wtk-pivot-origin-custom: **Custom** | A position you stored with **Set Custom**. |
 
 **Orient** sets how the handle is rotated:
 
@@ -87,7 +87,7 @@ While **Origin** or **Orient** is **Custom**, the Scene view shows its icon at t
 You can also press ++d++ in the Scene view to edit the pivot, starting from where the handle is: the first press edits its position with a handle, the second its rotation, and the third finishes. ++esc++ cancels.
 
 !!! note "Editing UVs"
-    In the **UV** tab the pivot sits on the UV tile, and **Origin** and **Orient** have modes of their own: Center, Custom and Last; Global, UV and Custom. See [The UV pivot in the Scene view](uvs.md#the-uv-pivot-in-the-scene-view).
+    In the **UV** tab the pivot sits on the UV tile, and **Origin** and **Orient** have modes of their own: Center, Last and Custom; Global, UV and Custom. See [The UV pivot in the Scene view](uvs.md#the-uv-pivot-in-the-scene-view).
 
 ## :wtk-transform-options: Transform Options
 

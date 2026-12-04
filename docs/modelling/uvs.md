@@ -26,7 +26,7 @@ Editing UVs by hand switches the edited faces to manual UVs.
   <figcaption>Unwrapping a cylinder and editing its UVs in the UV View.</figcaption>
 </figure>
 
-Its toolbar holds the **Transform** tools, the **Selection** modes and the **Pivot**, **Snap** and **Increment** options. The UV View has a pivot of its own: **Center** (of the selected UVs), **Custom** (a position you set) or **Last** (the center of the [last element you clicked](transform.md#the-last-element)), and ++z++ over the view cycles them. The toolbar also has:
+Its toolbar holds the **Transform** tools, the **Selection** modes and the **Pivot**, **Snap** and **Increment** options. The UV View has a pivot of its own: **Center** (of the selected UVs), **Last** (the center of the [last element you clicked](transform.md#the-last-element)) or **Custom** (a position you set), and ++z++ over the view cycles them. The toolbar also has:
 
 **Focus Mesh**
 :   With several meshes selected: when on, only the last mesh you worked on can be edited and the others are grayed out; when off, every selected mesh is shown in color and edited at once.
