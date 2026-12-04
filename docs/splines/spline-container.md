@@ -27,7 +27,7 @@ Creation stays on, so the next click starts another spline. Click **Create Splin
 
 With **Stick to Surface** on in the [New Splines panel](#new-splines-panel), new knots land on the collider under the cursor and are tilted to match it. With it off, or where there's no collider, they land on the ground plane, at height 0. The colliders of the Spline Container you're drawing into are skipped, so a road's knots don't land on its own mesh.
 
-New knots also use the [snapping](../modelling/transform.md#snapping) options shared by all World Toolkit tools. Turn snapping on in the :wtk-snap: **Snapping** panel of the Scene view, or with ++shift+v++.
+New knots also use the [snapping](../modelling/transform.md#snapping) options shared by all World Toolkit tools. Turn snapping on in the :wtk-snap: **Snapping** panel of the Scene view, or with ++shift+v++. Both work in the middle of a spline, and while you hold ++v++ the new knots snap even with snapping off.
 
 | Snapping | Where the new knot goes |
 |---|---|

@@ -37,6 +37,8 @@ Click **Line Ruler**, **Circle Ruler** or **Arc Ruler**, then press and drag in 
 
 Points snap like the rest of the toolkit (vertices, edges, other rulers, the grid and increments). With nothing to snap to, they land on the surface under the cursor or on the placement plane. Labels show the ruler's size and angle as you draw it.
 
+You can change the snapping in the middle of a ruler: ++shift+v++ turns it on or off, and while you hold ++v++ the points snap even with snapping off. The point under the cursor follows right away.
+
 ++esc++ drops the ruler being drawn, and with none, stops drawing. Otherwise the tool stays on for the next ruler. New rulers go to the group picked in [Ruler Groups](#ruler-groups); with no group yet, the first ruler makes one named **Rulers**.
 
 ## :lucide-ruler-dimension-line: Measurements

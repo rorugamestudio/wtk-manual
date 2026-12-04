@@ -11,7 +11,7 @@ What changed in each World Toolkit release, newest first.
 ## :lucide-tag: v0.0.8
 
 !!! warning "Upgrading from v0.0.7"
-    - **Origin** **Individual** is now the **Individual Origins** toggle, in the **Pivot Position** card and overlay: a pivot saved as **Individual** comes back as **Center** with **Individual Origins** on, and ++z++ cycles **Center**, **Custom** and **Last**. Vertices shared by the elements no longer go to the average of where each element takes them, but where the elements' planes meet, so connected faces stay flat. See [Individual Origins](../modelling/transform.md#individual-origins).
+    - **Origin** **Individual** is now the **Individual Origins** toggle, in the **Pivot Position** card and overlay: a pivot saved as **Individual** comes back as **Center** with **Individual Origins** on, and ++z++ cycles **Center**, **Last** and **Custom**. Vertices shared by the elements no longer go to the average of where each element takes them, but where the elements' planes meet, so connected faces stay flat. See [Individual Origins](../modelling/transform.md#individual-origins).
     - The **Ruler** snapping option no longer snaps by itself: it makes the rulers count as mesh geometry for the other modes. Turn on **Vertex** for their ends, centers and crossings, **Edge Center** for their middles and **Edge** for anywhere along them; each uses its own tolerance, and the Ruler **Tolerance** is gone. See [Snapping](../modelling/transform.md#snapping).
     - **Show Face Orientation** moved from the Modelling Settings (**Misc**) to the **Face Orientation** button of the Modelling Edit toolbar, and keeps its value. See [Face Orientation](../modelling/selection.md#face-orientation).
     - **Backface Picking** moved from the Modelling Settings (**Misc**) to a dropdown of the Modelling Edit toolbar, after the box selection rules, and keeps its value. See [Backface Picking](../modelling/selection.md#backface-picking).
@@ -62,6 +62,7 @@ What changed in each World Toolkit release, newest first.
 ### :wtk-splines: Splines
 
 - **World Space** in the :wtk-selected-knots: **Selected Knots** panel shows and sets the knots' **Position** and **Rotation** in world coordinates instead of relative to their Spline Container. See [Selected Knots panel](../splines/spline-container.md#selected-knots-panel)
+- ++shift+v++ turns snapping on or off in the middle of a spline, and holding ++v++ snaps the new knots while snapping is off. See [Where new knots land](../splines/spline-container.md#where-new-knots-land)
 
 ### :lucide-ruler: Rulers
 
@@ -70,6 +71,7 @@ What changed in each World Toolkit release, newest first.
 - **Offset**, in the **Ruler Groups** list (**Line Offset** in the component), draws a group's finite lines some pixels away from the points they measure, with ticks that reach back to them. New groups start at 20; the groups you already have stay at 0. See [Measurements](../more/rulers.md#measurements)
 - Rulers have a black outline, so they stand out from edges and other lines
 - While **Line Ruler**, **Circle Ruler** or **Arc Ruler** is on, its icon follows the cursor in the Scene view. See [Drawing rulers](../more/rulers.md#drawing-rulers)
+- ++shift+v++ turns snapping on or off in the middle of a ruler, and holding ++v++ snaps its points while snapping is off; the point under the cursor follows right away. See [Drawing rulers](../more/rulers.md#drawing-rulers)
 - **Infinite** lines reach the border of the view from every angle; in perspective they could end before it
 - Circles and arcs of a **Dashed** group show their dashes at every size; small ones looked solid
 
@@ -77,6 +79,7 @@ What changed in each World Toolkit release, newest first.
 
 - **Preserve UVs** keeps the texture in place on every face of a crate-like mesh, whose faces each use the whole texture: faces that only shared a UV at a corner, or along an edge where the texture is mirrored, were kept together, so moving that corner stretched the texture on one of them. Faces stay joined only where their UVs continue from one to the other. See [Transform Options](../modelling/transform.md#transform-options)
 - **Extrude** with **Shell** keeps the texture: the flipped faces left at the base had their UVs on the wrong corners, and the new caps had none. The base faces now keep their texture and the caps take the texture, shading and UV links of the faces they were extruded from. See [Extrude](../modelling/editing-tools.md#extrude)
+- ++esc++, ++enter++ and the snapping keys sometimes did nothing while drawing a ruler or a spline: the overlay button that started the tool, or one clicked while drawing, kept the keyboard and took the keys. Drawing takes the keys back when it starts and whenever the cursor is over the Scene view. See [Drawing rulers](../more/rulers.md#drawing-rulers)
 
 ## :lucide-tag: v0.0.7
 
