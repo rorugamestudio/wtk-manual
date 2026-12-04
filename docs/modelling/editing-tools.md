@@ -40,6 +40,8 @@ Pulls the selected faces or edges out to create new geometry.
 !!! tip
     In edge or face mode, you can also extrude by holding ++shift++ when you start dragging a move, rotate or scale handle. See [Transform](transform.md).
 
+When you extrude faces, each new side face takes the material of the face that stays across its edge, so pulling up the top of a box raises walls like the box's. Where no face stays across the edge (an open border, or a face extruded on its own next to another selected face), it takes the material of the face it was extruded from.
+
 On a mesh with manual UVs and [Preserve UVs](transform.md#transform-options) on, the new side faces continue the texture of the faces beside them instead of stretching it, and the extruded faces keep theirs.
 
 <figure class="wtk-video">
