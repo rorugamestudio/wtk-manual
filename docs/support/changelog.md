@@ -55,6 +55,10 @@ What changed in each World Toolkit release, newest first.
 - **Join Surfaces** keeps the materials where the Smart Surfaces overlap. A piece made with **Extract** or **Separate** and joined back lost its materials, or got back the old ones if you had changed them, and the area two surfaces with the same material share took the first one. See [Splitting and joining surfaces](../modelling/smart-surfaces.md#splitting-and-joining-surfaces)
 - **Delete Unused Materials** is also in the **Materials** section, below **Add Material**. See [Materials](../modelling/editing-tools.md#materials)
 
+### :wtk-splines: Splines
+
+- **World Space** in the :wtk-selected-knots: **Selected Knots** panel shows and sets the knots' **Position** and **Rotation** in world coordinates instead of relative to their Spline Container. See [Selected Knots panel](../splines/spline-container.md#selected-knots-panel)
+
 ### :lucide-ruler: Rulers
 
 - Snapping takes rulers as mesh geometry while **Ruler** is on: lines, circles and arcs are edges, their ends, centers and crossings vertices and the middles of lines and arcs edge centers, so **Vertex** (and ++v++), **Edge**, **Edge Center** and **Projected Edge** work with them, in Modelling and spline snapping. See [Snapping](../modelling/transform.md#snapping)

@@ -122,8 +122,11 @@ The :wtk-selected-knots: **Selected Knots** panel says how many knots are select
 **Closed**
 :   Whether the selected knots' splines are closed loops.
 
+**World Space**
+:   Shows and sets **Position** and **Rotation** in world coordinates. Off, they are relative to the knots' Spline Container. The choice is kept between sessions.
+
 **Position** and **Rotation**
-:   The knots' position and rotation, relative to their Spline Container.
+:   The knots' position and rotation, relative to their Spline Container or, with **World Space** on, in the world. **R** resets the rotation to (0, 0, 0) in the same space.
 
 **Linear**, **Auto** and **Bezier**
 :   The knot type, see the table below. With a single **Bezier** knot selected, the **Bezier** list picks how its handles behave.
