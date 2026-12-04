@@ -57,6 +57,8 @@ UV selection works on its own component types, chosen in the toolbar or with the
 | ++3++ | :wtk-select-face: Faces |
 | ++4++ | Islands |
 
+++q++ switches to the :wtk-select: **Select** tool, as in the Scene view.
+
 The toolbar also has **UV corners** and **Connected 3D** modes, and box-selection rules for edges and faces, as in the [Scene view](selection.md#box-selection-rules).
 
 As in the Scene view, a box being dragged in the UV View already shows what it will select, in every mode and with ++shift++ or ++ctrl++ applied. The selection changes when you release the mouse, and leaves an undo step only when it changes.
