@@ -29,7 +29,7 @@ The **Ruler Tools** overlay sits on the Scene view's left toolbar by default and
 
 ## :lucide-pencil-ruler: Drawing rulers
 
-Click **Line Ruler**, **Circle Ruler** or **Arc Ruler**, then press and drag in the Scene view, or click and click:
+Click **Line Ruler**, **Circle Ruler** or **Arc Ruler**, then press and drag in the Scene view, or click and click. While the tool is on, its icon follows the cursor in the Scene view, so you can see which kind of ruler a click starts:
 
 - A **line** goes from its first point to its second. Hold ++shift++ while you place or drag its end to turn it in steps of **Line Angle Lock (Shift)**, in the placement plane.
 - A **circle** goes from its center out to a point on it.

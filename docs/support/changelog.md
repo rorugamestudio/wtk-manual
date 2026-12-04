@@ -61,6 +61,7 @@ What changed in each World Toolkit release, newest first.
 - **Projected Edge** onto rulers: a line projects like an edge, a circle or an arc onto its whole circle, landing on the part of the curve under the cursor; **Individual Origins** and **Projection Offset** apply. See [Projected snaps](../modelling/transform.md#projected-snaps)
 - **Offset**, in the **Ruler Groups** list (**Line Offset** in the component), draws a group's finite lines some pixels away from the points they measure, with ticks that reach back to them. New groups start at 20; the groups you already have stay at 0. See [Measurements](../more/rulers.md#measurements)
 - Rulers have a black outline, so they stand out from edges and other lines
+- While **Line Ruler**, **Circle Ruler** or **Arc Ruler** is on, its icon follows the cursor in the Scene view. See [Drawing rulers](../more/rulers.md#drawing-rulers)
 - **Infinite** lines reach the border of the view from every angle; in perspective they could end before it
 - Circles and arcs of a **Dashed** group show their dashes at every size; small ones looked solid
 
