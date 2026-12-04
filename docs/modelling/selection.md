@@ -30,7 +30,7 @@ Choosing a component mode switches Unity's tool context to **WTK: Editable Mesh*
 - With ++alt++ held, clicks go to the Scene view camera instead of selecting.
 - ++q++ switches to the :wtk-select: **Select** tool.
 
-When several components are under the cursor, a component on a face turned toward the camera wins over one on a face turned away. After that, the vertex or edge closest to the cursor wins, within its **Vertex Hitbox** or **Edge Hitbox** (see [Modelling Settings](settings.md#misc)), or the face closest to the camera. Components on faces turned away from the camera can only be picked when **Backface Picking** allows it (see [Modelling Settings](settings.md)). Hidden components can't be selected.
+When several components are under the cursor, a component on a face turned toward the camera wins over one on a face turned away. After that, the vertex or edge closest to the cursor wins, within its **Vertex Hitbox** or **Edge Hitbox** (see [Modelling Settings](settings.md#misc)), or the face closest to the camera. Components on faces turned away from the camera can only be picked when **Backface Picking** allows it (see [Backface Picking](#backface-picking)). Hidden components can't be selected.
 
 Copies of a vertex or edge on the same spot, such as the separate vertices each face of an imported mesh keeps at a corner, the corner of a block resting on the ground, or a long edge running over shorter ones on the other side (a T-junction), are equally close to the cursor. Then the face under the cursor decides: hover the spot from inside a face to pick the vertex or edge that belongs to that face, in the same object or in another selected one. Away from their faces, the pick stays as above. The highlight and the click always agree.
 
@@ -71,9 +71,24 @@ The toolbar lets you decide what a box selection includes:
 :   :wtk-box-intersect: **Intersecting** (any edge the box touches), :wtk-box-center: **Midpoint** (edges whose middle is inside the box) or :wtk-box-inside: **Fully Inside**.
 
 **Faces**
-:   :wtk-box-intersect: **Touching Box**, :wtk-box-center: **Center Only** (faces whose center is inside the box) or :wtk-box-inside: **Fully Inside**.
+:   A dropdown whose icon shows the current rule: :wtk-box-intersect: **Touching Box**, :wtk-box-center: **Center Only** (faces whose center is inside the box) or :wtk-box-inside: **Fully Inside**.
 
 :wtk-supporting-edges: **Support Edges**, also in the toolbar, lets edge selection pick the support edges made with **Create Support Edge** (see [Cleanup](editing-tools.md#cleanup)). It turns on by itself when you create one.
+
+### :wtk-backface-picking-visibility: Backface Picking
+
+The **Backface Picking** dropdown, after the box selection rules in the Modelling Edit toolbar, says whether you can pick vertices, edges and faces on faces turned away from the camera. Its icon shows the current choice:
+
+:wtk-backface-picking-off: **Off**
+:   Never.
+
+:wtk-backface-picking-visibility: **Respect Component Visibility**
+:   As the **Backface** toggle of the vertex, edge or face row in [Components Visibility](settings.md#components-visibility) says. The default.
+
+:wtk-backface-picking-always: **Always True**
+:   Always, whatever the visibility settings.
+
+It applies to the highlight and to the click alike, in every component mode of topology editing.
 
 ## :lucide-keyboard: Keyboard shortcuts
 

@@ -96,9 +96,6 @@ The snapping options, in two groups: **Scene View** and **UV View**. They're the
 **Vertex Hitbox (px)** and **Edge Hitbox (px)**
 :   How far from the cursor, in pixels, a vertex or an edge is highlighted and selected. The highlight and the click use the same distance, so what is highlighted is what a click takes. Both are 8 by default.
 
-**Backface Picking**
-:   Whether you can pick components on faces turned away from the camera: **Off**, following the visibility settings (**Respect Component Visibility**: the **Backface** toggle of the vertex, edge or face row in [Components Visibility](#components-visibility)), or always (**Always True**). It applies to the highlight and to the click alike.
-
 **Show Individual Origin Gizmos**
 :   On by default. With [Individual Origins](transform.md#individual-origins) on, draws a small XYZ gizmo at the center of each selected vertex, edge or face, along the axes it moves, turns and scales on.
 
