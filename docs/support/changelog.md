@@ -79,6 +79,7 @@ What changed in each World Toolkit release, newest first.
 
 - **Preserve UVs** keeps the texture in place on every face of a crate-like mesh, whose faces each use the whole texture: faces that only shared a UV at a corner, or along an edge where the texture is mirrored, were kept together, so moving that corner stretched the texture on one of them. Faces stay joined only where their UVs continue from one to the other. See [Transform Options](../modelling/transform.md#transform-options)
 - **Extrude** with **Shell** keeps the texture: the flipped faces left at the base had their UVs on the wrong corners, and the new caps had none. The base faces now keep their texture and the caps take the texture, shading and UV links of the faces they were extruded from. See [Extrude](../modelling/editing-tools.md#extrude)
+- **Inset** keeps the material of the inset face on the ring of faces it adds: each ring face took the material of whichever face touching its edge came first in the mesh, often the neighbouring face outside the inset. See [Inset](../modelling/editing-tools.md#inset)
 - ++esc++, ++enter++ and the snapping keys sometimes did nothing while drawing a ruler or a spline: the overlay button that started the tool, or one clicked while drawing, kept the keyboard and took the keys. Drawing takes the keys back when it starts and whenever the cursor is over the Scene view. See [Drawing rulers](../more/rulers.md#drawing-rulers)
 
 ## :lucide-tag: v0.0.7
