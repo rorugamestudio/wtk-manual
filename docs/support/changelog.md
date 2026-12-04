@@ -75,6 +75,7 @@ What changed in each World Toolkit release, newest first.
 ### :lucide-bug: Bug fixes
 
 - **Preserve UVs** keeps the texture in place on every face of a crate-like mesh, whose faces each use the whole texture: faces that only shared a UV at a corner, or along an edge where the texture is mirrored, were kept together, so moving that corner stretched the texture on one of them. Faces stay joined only where their UVs continue from one to the other. See [Transform Options](../modelling/transform.md#transform-options)
+- **Extrude** with **Shell** keeps the texture: the flipped faces left at the base had their UVs on the wrong corners, and the new caps had none. The base faces now keep their texture and the caps take the texture, shading and UV links of the faces they were extruded from. See [Extrude](../modelling/editing-tools.md#extrude)
 
 ## :lucide-tag: v0.0.7
 
