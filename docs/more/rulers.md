@@ -12,7 +12,7 @@ With the **Ruler** option of [Snapping](../modelling/transform.md#snapping) on, 
 
 The **Ruler Tools** overlay sits on the Scene view's left toolbar by default and works in every tool context:
 
-:wtk-ruler: **Show Rulers**
+:wtk-ruler-show: **Show Rulers**
 :   Draws the rulers of the visible ruler groups and lets the snapping use them (the **Ruler** option of [Snapping](../modelling/transform.md#snapping)). On by default.
 
 :wtk-ruler-edit: **Edit Rulers**

@@ -174,7 +174,7 @@ For whole objects, the **Mesh** card has:
 
 ## :wtk-x-ray: X-Ray
 
-The views of the selected meshes are grouped at the top of the Modelling Edit toolbar: :wtk-x-ray: **X-Ray**, :wtk-exploded-faces: **Exploded Faces**, :wtk-textureless: **Textureless** and :wtk-face-orientation: **Face Orientation**. Each one is its own toggle, so you can turn on several at once.
+The views of the selected meshes are grouped near the top of the Modelling Edit toolbar, under the Topology / UV switch: :wtk-x-ray: **X-Ray**, :wtk-exploded-faces: **Exploded Faces**, :wtk-textureless: **Textureless** and :wtk-face-orientation: **Face Orientation**. Each one is its own toggle, so you can turn on several at once.
 
 The **X-Ray** button turns on an X-Ray view of the selected meshes. You can see and select components on the far side.
 

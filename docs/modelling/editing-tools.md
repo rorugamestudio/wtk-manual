@@ -349,10 +349,10 @@ While painting, hold ++ctrl++ (++cmd++ on macOS) to pick a color from the mesh: 
 
 ## :wtk-materials: Materials
 
-The **Materials** section lists the mesh's material slots.
+The **Materials** section lists the mesh's material slots, one entry each: the slot's material on a sphere with the slot's number, the material's field under it, and the slot's **Apply**, **Select** and **Delete** buttons beside it. The picture grows with the window's width. Pick another material with the field, or drop one from the Project window on the picture, to change the slot's material. A click on the picture finds the material in the Project window, a double click opens it. The section is in the **UV** tab too, after **Modify**.
 
 - **Add Material** adds a slot.
-- **Assign** gives the slot's material to the selected faces.
+- **Apply** gives the slot's material to the selected faces.
 - **Select** adds the faces that use that slot to the selection.
 - **Delete** removes the slot.
 - **Delete Unused Materials** removes the slots no face uses; hidden faces count as using theirs. It's also in the **Modify Cleanup** section.

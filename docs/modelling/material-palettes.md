@@ -6,7 +6,7 @@ icon: wtk/materials
 
 A **Material Palette** is an asset that holds a set of materials you work with: the walls of a level, the surfaces of a street, the materials of one building. The **Material Palettes** window shows them, switches between palettes with one click and gives their materials to what you have selected.
 
-Open the window with **Open Material Palettes** in the **Materials** section of the **Topology** tab, from the [Modelling Tools](editing-tools.md#modelling-tools-search) menu, from **Window > World Toolkit > Material Palettes**, or by double-clicking a palette asset.
+Open the window with **Open Material Palettes** in the **Materials** section of the **Topology** and **UV** tabs, from the [Modelling Tools](editing-tools.md#modelling-tools-search) menu, from **Window > World Toolkit > Material Palettes**, or by double-clicking a palette asset.
 
 ## :lucide-swatch-book: Palettes
 
@@ -28,7 +28,7 @@ A palette holds each material once: adding one it already has selects it instead
 
 ## :lucide-layout-grid: Tiles and 3D
 
-**Tiles** shows each material as a flat texture tile, the way it covers one UV tile. **3D** shows it on a shape, the one picked in the inspection panel. The slider next to them sets how large the materials are.
+**Tiles** shows each material as a flat tile with each of its textures once, whatever tiling the material gives them. **3D** shows it on a shape, the one picked in the inspection panel. The slider next to them sets how large the materials are.
 
 ## :lucide-paintbrush: Applying a material
 
@@ -39,7 +39,7 @@ Double-click a material, or press ++enter++, to give it to the selection:
 
 You can also drag a material out of the grid, onto an object, onto the [selected faces](editing-tools.md#materials) or into any material field, as you would from the Project window.
 
-Right-click a material for **Use for New Meshes**, which makes it the **Material** of the **Create** tab.
+Right-click a material for **Apply** and **Select** (the same as the buttons under the inspection panel), **New Meshes**, which makes it the **Material** of the **Create** tab, and **Delete**, which takes it out of the palette (the material stays in the project).
 
 ## :lucide-search: Inspecting a material
 
@@ -69,4 +69,4 @@ The menu at the end has **Reset View**, which turns the shape and the light back
 | Drag with the right button, or with ++shift++ | Turns the light. A yellow dot shows where it comes from. |
 | Scroll | Zooms. |
 
-**Apply** does the same as a double click, **New Meshes** uses the material for newly created meshes, and **Select** selects it in the Project window.
+**Apply** does the same as a double click, and **Select** selects the material in the Project window.
