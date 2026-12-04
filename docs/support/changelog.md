@@ -56,6 +56,7 @@ What changed in each World Toolkit release, newest first.
 - **Separate** on several selected objects leaves every new object selected, instead of only the last one
 - **Join Surfaces** keeps the materials where the Smart Surfaces overlap. A piece made with **Extract** or **Separate** and joined back lost its materials, or got back the old ones if you had changed them, and the area two surfaces with the same material share took the first one. See [Splitting and joining surfaces](../modelling/smart-surfaces.md#splitting-and-joining-surfaces)
 - **Delete Unused Materials** is also in the **Materials** section, below **Add Material**. See [Materials](../modelling/editing-tools.md#materials)
+- **Extrude** follows **Preserve UVs**: on a mesh with manual UVs, each side face of an extrusion continues the texture of the face beside it, at the same scale and without a seam, and the extruded faces keep theirs, also while you drag a handle with ++shift++. The side faces used to stretch the UVs of their corners. See [Transform Options](../modelling/transform.md#transform-options)
 
 ### :wtk-splines: Splines
 

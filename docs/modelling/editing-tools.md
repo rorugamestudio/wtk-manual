@@ -40,6 +40,8 @@ Pulls the selected faces or edges out to create new geometry.
 !!! tip
     In edge or face mode, you can also extrude by holding ++shift++ when you start dragging a move, rotate or scale handle. See [Transform](transform.md).
 
+On a mesh with manual UVs and [Preserve UVs](transform.md#transform-options) on, the new side faces continue the texture of the faces beside them instead of stretching it, and the extruded faces keep theirs.
+
 <figure class="wtk-video">
   <video controls muted loop playsinline preload="none" poster="../../assets/videos/modelling/smart-extrude.webp">
     <source src="../assets/videos/modelling/smart-extrude.mp4" type="video/mp4">
