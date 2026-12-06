@@ -104,6 +104,14 @@ Merges the selected vertices.
     - **Collapse**: each connected group of selected vertices becomes its own vertex.
     - **Distance**: only selected vertices closer than **Distance** are merged.
 
+### :wtk-modify-target-merge: Target Merge
+
+Merges vertices by dragging them in the Scene view. Drag a vertex onto another vertex of the same mesh: it merges into that vertex, where the target is. Drag a selected vertex instead and the whole vertex selection of its mesh merges into the target. The faces around them come out as with [Merge](#merge).
+
+- The tool switches to vertex mode, and leaving it goes back to the mode you were in.
+- Clicking a vertex still selects it, and dragging from empty space draws a box selection.
+- ++esc++ cancels a drag; pressed again, it leaves the tool.
+
 ### :wtk-modify-knife: Knife
 
 Cuts new edges across faces by hand.
