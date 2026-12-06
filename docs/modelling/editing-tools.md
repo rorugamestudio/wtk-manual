@@ -193,9 +193,7 @@ Clicking one of these buttons applies it right away with the current amount; its
 | :wtk-modify-separate: **Separate** | Moves the selected faces into a new object, with only the materials they use. |
 | :wtk-modify-rip: **Rip** | Tears the selection open, so it can be pulled apart. In face mode the button reads **Extract**: the faces are detached as their own island. |
 | :wtk-modify-rip-fill: **Rip Fill** | Tears the selection open and fills simple gaps. |
-| :wtk-modify-dissolve-vertices: **Dissolve Verts** | Removes the selected vertices but keeps the surrounding faces. |
-| :wtk-modify-dissolve-edges: **Dissolve Edges** | Removes the selected edges but keeps the surrounding faces. |
-| :wtk-modify-dissolve-faces: **Dissolve Faces** | Merges the selected connected faces into one. |
+| :wtk-modify-dissolve-vertices: **Dissolve** | One button that follows the component mode. **Dissolve Vertices** removes the selected vertices but keeps the surrounding faces, **Dissolve Edges** removes the selected edges but keeps the surrounding faces, and **Dissolve Faces** merges the selected connected faces into one. |
 | :wtk-modify-triangulate: **Triangulate** | Splits the selected faces into triangles. |
 | :wtk-modify-tris-to-quads: **Tris to Quads** | Joins pairs of adjacent triangles into quads. |
 | :wtk-modify-poke: **Poke** | Splits each selected face into triangles around a new center vertex. |
