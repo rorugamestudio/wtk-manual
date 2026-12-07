@@ -8,6 +8,12 @@ What changed in each World Toolkit release, newest first.
 
 <div class="wtk-version-picker"></div>
 
+## :lucide-tag: v0.0.9
+
+### :lucide-ruler: Rulers
+
+- :wtk-ruler-grid: **Grid Ruler** draws a grid of square cells in three clicks: its first corner, the end of its width (which also sets its angle; ++shift++ turns it in angle steps) and its depth. Width and depth come in whole cells unless the point snaps to something or you hold ++ctrl++. **Grid Cell Size** and **Grid Subdivisions** in **Ruler Options** set the cells and the fainter lines inside them. Its lines are edges for the snapping, their crossings vertices and the middles between crossings edge centers. Fields type its width, depth, angle, cell size and subdivisions, in the Scene view, the **Ruler Groups** list and the **Ruler Group** component. See [Drawing rulers](../more/rulers.md#drawing-rulers)
+
 ## :lucide-tag: v0.0.8
 
 !!! warning "Upgrading from v0.0.7"
