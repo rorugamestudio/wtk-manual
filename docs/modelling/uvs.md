@@ -84,7 +84,7 @@ The fields a tool doesn't use are grayed out. **Reset** brings back the defaults
 
 While you edit UVs in the Scene view, the pivot is the UV tile and the handle together. The tile drawn on the selection is one of the texture's own tiles, from one whole UV coordinate to the next, with the shape the texture has on the selected faces, and the handle sits on its point at **Pivot Alignment On Tile** **U** and **V**, from 0 to 1 across and up the tile (0.5, 0.5 is its center), set in the **Pivot Position** card or the Scene view's **Pivot Position** overlay. A new **U** or **V** keeps the tile and moves the pivot inside it.
 
-The **UV** tab has pivot modes of its own, which the Scene view's **Tool Settings** and the ++z++ / ++x++ shortcuts follow while you edit UVs. The **Topology** tab keeps its own.
+The **UV** tab has pivot modes of its own, which the Scene view's **Tool Settings** and the ++z++ / ++x++ shortcuts follow while you edit UVs, and its own **Custom Origin** and **Custom Orient**. The **Topology** tab keeps its own: setting a custom pivot or orientation in one tab leaves the other's as it was.
 
 **Origin**
 :   **Center**: the tile starts on the texture tile under the selection's center.

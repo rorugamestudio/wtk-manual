@@ -24,7 +24,7 @@ It shows in topology editing. **Show Transform Preview**, in the Modelling Setti
 
 ## :lucide-crosshair: Pivot and orientation
 
-Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/**Pivot** and **Global**/**Local** dropdowns, while a modelling transform tool is active.
+Both are in the Scene view's **Tool Settings**, in place of Unity's **Center**/**Pivot** and **Global**/**Local** dropdowns, while a modelling transform tool is active. Unity's own setting stays yours for GameObjects: when you leave modelling, **Center**/**Pivot** and **Global**/**Local** go back to what you had chosen.
 
 **Origin** sets where the handle sits:
 
@@ -87,7 +87,7 @@ While **Origin** or **Orient** is **Custom**, the Scene view shows its icon at t
 You can also press ++d++ in the Scene view to edit the pivot, starting from where the handle is: the first press edits its position with a handle, the second its rotation, and the third finishes. ++esc++ cancels.
 
 !!! note "Editing UVs"
-    In the **UV** tab the pivot sits on the UV tile, and **Origin** and **Orient** have modes of their own: Center, Last and Custom; Global, UV and Custom. See [The UV pivot in the Scene view](uvs.md#the-uv-pivot-in-the-scene-view).
+    In the **UV** tab the pivot sits on the UV tile, and **Origin** and **Orient** have modes of their own: Center, Last and Custom; Global, UV and Custom. Its **Custom Origin** and **Custom Orient** are its own too: setting them in one tab leaves the other's as they were. See [The UV pivot in the Scene view](uvs.md#the-uv-pivot-in-the-scene-view).
 
 ## :wtk-transform-options: Transform Options
 
