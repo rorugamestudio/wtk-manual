@@ -188,6 +188,9 @@ Clicking one of these buttons applies it right away with the current amount; its
 :wtk-modify-push-pull: **Push/Pull**
 :   Moves the selected vertices away from or toward the transform pivot by **Distance**.
 
+:wtk-modify-snap-to-grid: **Snap to Grid**
+:   Moves each selected vertex to the nearest point of the world grid, whose cells are the **Grid Size** of the [Snapping](transform.md#snapping) options. The grid starts at the world origin and follows the world axes, whatever the object's rotation or the pivot orientation. In edge or face mode it moves the vertices of the selected edges or faces; with whole objects selected, all their vertices. It has no options and applies at once, without needing snapping to be on. The Scene view then shows how many vertices moved and the grid size, for example *Snapped 12 vertices to grid (0.5)*: vertices already on the grid don't count. Vertices that land on the same point stay separate; join them with [Merge](#merge).
+
 **Preserve Borders**, in the Smooth and Relax options, keeps the vertices on open borders of the mesh in place.
 
 ## :wtk-topology: Modify

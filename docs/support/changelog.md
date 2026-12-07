@@ -10,6 +10,10 @@ What changed in each World Toolkit release, newest first.
 
 ## :lucide-tag: v0.0.9
 
+### :wtk-modelling: Modelling (Editable Mesh)
+
+- :wtk-modify-snap-to-grid: **Snap to Grid**, in the Topology tab under Push/Pull, moves the selected vertices (or those of the selected edges, faces or objects) to the nearest point of the world grid, using the **Grid Size** of the Snapping options, and shows how many moved: *Snapped 12 vertices to grid (0.5)*. `wtk_modelling_apply` runs it as `snap_to_grid`. See [Deformation](../modelling/editing-tools.md#deformation)
+
 ### :lucide-ruler: Rulers
 
 - :wtk-ruler-grid: **Grid Ruler** draws a grid of square cells in three clicks: its first corner, the end of its width (which also sets its angle; ++shift++ turns it in angle steps) and its depth. Width and depth come in whole cells unless the point snaps to something or you hold ++ctrl++. **Grid Cell Size** and **Grid Subdivisions** in **Ruler Options** set the cells and the fainter lines inside them. Its lines are edges for the snapping, their crossings vertices and the middles between crossings edge centers. Fields type its width, depth, angle, cell size and subdivisions, in the Scene view, the **Ruler Groups** list and the **Ruler Group** component. See [Drawing rulers](../more/rulers.md#drawing-rulers)
