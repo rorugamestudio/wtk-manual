@@ -13,6 +13,7 @@ What changed in each World Toolkit release, newest first.
 ### :wtk-modelling: Modelling (Editable Mesh)
 
 - :wtk-modify-snap-to-grid: **Snap to Grid**, in the Topology tab under Push/Pull and in the [Modelling Tools](../modelling/editing-tools.md#modelling-tools-search) list, moves the selected vertices (or those of the selected edges, faces or objects) to the nearest point of the world grid, using the **Grid Size** of the Snapping options, and shows how many moved: *Snapped 12 vertices to grid (0.5)*. `wtk_modelling_apply` runs it as `snap_to_grid`. See [Deformation](../modelling/editing-tools.md#deformation)
+- **UV Projection** has a **World Space** toggle for **Planar** and **Box**, on by default: the projection uses world positions, so the texture keeps its size and lines up across objects whatever their position, rotation and scale. Turn it off to project in the object's own space, as before. See [Projection](../modelling/uvs.md#projection)
 
 ### :lucide-ruler: Rulers
 

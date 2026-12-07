@@ -186,6 +186,9 @@ The **Align UVs To 3D** card has a second grid of arrow buttons: each one moves 
 **Axis**
 :   The projection direction. **Best** picks the right one for each face.
 
+**World Space**
+:   For **Planar** and **Box**, on by default. On, the projection uses world positions: the texture keeps its size and lines up across objects, whatever their position, rotation and scale. Off, it uses the object's own space, so the texture moves, turns and scales with the object. **Cylindrical** and **Spherical** always use the object's own space, around its pivot.
+
 **Scale**, **Offset** and **Rotation** adjust the result. Press **Apply** to project.
 
 ## :lucide-sun: Lightmap UVs
