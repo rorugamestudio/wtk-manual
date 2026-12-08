@@ -121,17 +121,19 @@ A short red shaft along U, a green one along V and a small yellow quad centered 
 
 ## :lucide-scissors: Seams and islands
 
-**Cut**
-:   Cuts the selected UV edges, creating a seam.
+These buttons are in the **Tweak UV Islands** card, the first of the **Modify** section of the **UV** tab: **Sew** and **Cut**, then **Join Faces** and **Extract**.
 
 **Sew**
 :   Sews the selected UV edges back together.
 
-**Extract**
-:   Turns the selection into separate UV islands.
+**Cut**
+:   Cuts the selected UV edges, creating a seam.
 
 **Join Faces**
 :   Moves the selected islands to their matching shared edges and sews them.
+
+**Extract**
+:   Turns the selection into separate UV islands.
 
 To fix islands that ended up mirrored, see **Unflip Islands** in the [**Flip**](#the-uv-pivot-in-the-scene-view) card.
 
@@ -149,7 +151,7 @@ UV seams are drawn in the Scene view while the **UV** tab is active, as dashed l
 :   Flattens the selected UVs while keeping seams and leaving unselected UVs where they are. It opens the **Unfolding** card, above **Strip U** / **Strip V** and **Path U** / **Path V**.
 
 **Pack**
-:   Arranges whole islands inside the texture area without changing their proportions. In the **Pack UV Islands** card, **Start** and **End** (U and V) set the area to pack into, and **Padding** the space around islands and along the area's border, in UV units.
+:   Arranges whole islands inside the texture area without changing their proportions. In the **Pack UV Islands** card, the last of the **Modify** section, **Start** and **End** (U and V) set the area to pack into, and **Padding** the space around islands and along the area's border, in UV units.
 
 **Strip U** / **Strip V**
 :   Lays the selected faces out as one horizontal or vertical strip. Useful for trims, pipes and road-like textures. A selection of quads is laid out as a grid. A single row of faces with triangles or n-gons in it, however it's triangulated (fans, an odd number of triangles), is laid out along its two long borders: each border becomes a straight line, with its vertices spaced by their distance along it, and both are stretched to the same length. A row closed into a ring opens along one edge. A strip of several rows is laid out as a rectangle: its two long sides straight along the strip, its ends straight across, and the vertices inside placed the way **Unfold** places them. Other selections with triangles or n-gons, such as a whole fan, a ring of several rows or faces that branch off, are unfolded as they are.
@@ -166,7 +168,7 @@ To line islands up with the U or V axis, see **Straighten Islands** in the [**Qu
 
 ## :lucide-align-center: Aligning
 
-The aligning tools are cards at the end of the **Modify** section of the **UV** tab. First, **Distribute Islands** places the selected islands one after another along U (**Distribute U**) or V (**Distribute V**), with **Island Spacing** between them.
+The aligning tools are cards near the end of the **Modify** section of the **UV** tab, just before **Pack UV Islands**. First, **Distribute Islands** places the selected islands one after another along U (**Distribute U**) or V (**Distribute V**), with **Island Spacing** between them.
 
 The **Align Elements** card lines up the selected UVs:
 
