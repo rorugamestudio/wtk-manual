@@ -24,6 +24,10 @@ What changed in each World Toolkit release, newest first.
 - The **UV** tab's **Modify** section opens with a **Tweak UV Islands** card holding **Sew** and **Cut**, then **Join Faces** and **Extract**, and ends with the **Pack UV Islands** card. See [Seams and islands](../modelling/uvs.md#seams-and-islands)
 - In the **UV** tab, the **Auto Open UV View** toggle is now **Auto Open**, to the right of **Open UV View**. The Modelling settings keep it as **Auto Open UV View**. See [The UV View](../modelling/uvs.md#the-uv-view)
 
+### :wtk-roads: Roads
+
+- Rebuilding a road no longer rewrites thousands of lines of the scene file. With **Auto Externalize Meshes** on, the data a road keeps beside its mesh (each vertex's place along the profile, used by anchored connections and city block floors, and the border outline used to merge overlapping borders) is saved with the mesh in its `Render.asset` in the `<SceneName>_Meshes` folder, as a junction's wear mask already was. In the scene, as when the meshes are internalized, it is written as one compact line per list instead of a line per value, so rebuilding a road shows up as a few changed lines. Existing scenes take the new format on their next save. See [Scene Meshes](../modelling/settings.md#scene-meshes)
+
 ### :lucide-ruler: Rulers
 
 - :wtk-ruler-grid: **Grid Ruler** draws a grid of square cells in three clicks: its first corner, the end of its width (which also sets its angle; ++shift++ turns it in angle steps) and its depth. Width and depth come in whole cells unless the point snaps to something or you hold ++ctrl++. **Grid Cell Size** and **Grid Subdivisions** in **Ruler Options** set the cells and the fainter lines inside them. Its lines are edges for the snapping, their crossings vertices and the middles between crossings edge centers. Fields type its width, depth, angle, cell size and subdivisions, in the Scene view, the **Ruler Groups** list and the **Ruler Group** component. See [Drawing rulers](../more/rulers.md#drawing-rulers)

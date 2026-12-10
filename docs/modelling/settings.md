@@ -115,10 +115,12 @@ Where the editable mesh data is stored.
 **Auto Externalize Meshes**
 :   When a scene is saved, moves the editable mesh data out of the scene into `.emesh` files in a `<SceneName>_Meshes` folder next to it. Keeps scene files small.
 
+    The meshes that tools generate, such as those of roads, junctions, decals and baked buildings, go to `<ObjectName> Render.asset` files in the same folder, together with what was worked out while building them: a junction's wear mask, a road's vertex positions along its profile and its border outline. Rebuilding a road or a junction then changes those files and leaves the scene file alone.
+
 **Auto Cleanup Unused Meshes**
 :   When a scene is saved, deletes the `.emesh` files in that folder that no scene or prefab uses anymore, such as the meshes of deleted objects.
 
-**Externalize Now**, **Internalize Now** and **Cleanup Unused Now** do the same on demand for the loaded scenes. **Internalize Now** asks for confirmation, moves the data back into the scenes and turns **Auto Externalize Meshes** off, so the next save doesn't move it out again.
+**Externalize Now**, **Internalize Now** and **Cleanup Unused Now** do the same on demand for the loaded scenes. **Internalize Now** asks for confirmation, moves the data back into the scenes (a road's data comes back with its mesh, kept compact) and turns **Auto Externalize Meshes** off, so the next save doesn't move it out again.
 
 **Cleanup Unused Now** lists the files it will delete, folder by folder, and asks before deleting them; the deleted files are listed in the Console. A scene with unsaved changes still counts what its saved file uses, so the cleanup first offers to save those scenes. Files that only an unsaved scene's saved file still uses are kept until that scene is saved.
 
