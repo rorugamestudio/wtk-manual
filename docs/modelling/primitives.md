@@ -75,6 +75,14 @@ Some primitives have extra options in that panel:
 - **Click** to add each point.
 - Press ++enter++ or **right-click** to finish the shape.
 
+Turn on **Freehand** in the **Create Mesh Options** panel to draw it in one stroke instead: **hold and drag** to trace the outline, then release to create it. The shape closes from the end of the stroke back to its start. Only the first point snaps, and it sets the plane the rest of the stroke is drawn on.
+
+**Sample Distance**
+:   The minimum distance between the points captured along the stroke.
+
+**Simplification**
+:   On release, points closer than this to the line through their neighbours are removed, so straight stretches keep only their ends. 0 keeps every captured point.
+
 ## :lucide-sliders-horizontal: Creation options
 
 **Plane**, **Orient**, **Orient to First Step** and **Create from Center** are in the **Create Mesh Options** panel. **Snap First Point to Surface** is there too, and under **Create Options** in the **Create** tab, next to **Material** and **Vertex Color**.
