@@ -13,11 +13,12 @@ Primitives are the starting point for most models. Pick one in the **Create** ta
 | :wtk-create-plane: **Plane** | :wtk-create-cube: **Cube** | :wtk-create-circle: **Circle** |
 | :wtk-create-cylinder: **Cylinder** | :wtk-create-cone: **Cone** | :wtk-create-sphere: **Sphere** |
 | :wtk-create-torus: **Torus** | :wtk-create-arch: **Arch** | :wtk-create-freeform: **Free-form** |
+| :wtk-create-stairs: **[Stair](#stair)** | | |
 
 The buttons under **Spline Based** create meshes from a spline. Select a single object with a spline first:
 
-:wtk-create-stairs: **Stairs**
-:   Creates editable stairs along the selected spline.
+:wtk-create-spline-stair: **Spline Stair**
+:   Creates an editable stair along the selected spline. See [Spline Stair](#spline-stair).
 
 :wtk-create-tube: **Tube**
 :   Creates an editable tube along the selected spline.
@@ -25,7 +26,7 @@ The buttons under **Spline Based** create meshes from a spline. Select a single 
 :wtk-create-surface: **Surface**
 :   Creates a surface that fills the area enclosed by the selected spline. See [Surface](#surface).
 
-Stairs, tubes and surfaces rebuild whenever you edit their spline. Their settings (steps and caps for stairs, sampling, roll, twist and corner rounding for tubes) are in the [Editable Primitive](editable-meshes.md#editable-primitives) inspector.
+Spline stairs, tubes and surfaces rebuild whenever you edit their spline. Their settings (steps and caps for spline stairs, sampling, roll, twist and corner rounding for tubes) are in the [Editable Primitive](editable-meshes.md#editable-primitives) inspector.
 
 <figure class="wtk-video">
   <video controls muted loop playsinline preload="none" poster="../../assets/videos/modelling/tube-primitive.webp">
@@ -58,6 +59,9 @@ Some primitives have extra options in that panel:
 
 :wtk-create-torus: **Torus**
 :   **Radius** goes to the center of the ring, and **Thickness** is the diameter of its round section. **Arc Degrees** works as for the cylinder.
+
+:wtk-create-stairs: **Stair**
+:   **Step Mode**, then **Steps** (with **Count**) or **Step Height** (with **Height**): the steps a new stair gets. See [Stair](#stair).
 
 :wtk-create-arch: **Arch**
 :   **Radius**, **Wall Margin** (the distance from the opening to the outer border of the wall), **Thickness**, **Arc Degrees** and **Segments**. **Radial Edges** divides the front and back walls into faces between the arch and the border. **Add Front Wall**, **Add Back Wall**, **Add Inner Band** and **Add Wall Caps** choose which parts are built.
@@ -97,14 +101,35 @@ Some primitives have extra options in that panel:
 
 **GameObject > World Toolkit > Modelling** creates primitives without drawing them:
 
-- **Plane**, **Cube**, **Circle**, **Cylinder**, **Cone**, **Sphere**, **Torus**, **Custom Polygon** and **Arch** are created with their default size, at the center of the Scene view, or as a child of the object you right-clicked in the Hierarchy. They get the **Create Options** material.
+- **Plane**, **Cube**, **Circle**, **Cylinder**, **Cone**, **Sphere**, **Torus**, **Custom Polygon**, **Arch** and **Stair** are created with their default size, at the center of the Scene view, or as a child of the object you right-clicked in the Hierarchy. They get the **Create Options** material.
 - **Free Form** starts drawing a [Free-form](#free-form) shape in the Scene view.
-- **Stairs from Spline**, **Tube from Spline** and **Surface from Spline** work like the **Spline Based** buttons, on the selected spline.
+- **Spline Stair from Spline**, **Tube from Spline** and **Surface from Spline** work like the **Spline Based** buttons, on the selected spline.
 - **Loft from Splines** lofts the selected splines in selection order. See [Loft](loft.md#loft-from-splines).
 
-## :wtk-create-stairs: Stairs
+## :wtk-create-stairs: Stair
 
-**Stairs** builds a staircase along a spline. Select the object with the spline and click **Stairs**: the stairs mesh is added to the spline object and follows its first path. The spline traces the stairs from end to end, and its height is the height the stairs climb or descend; draw it either way, from the bottom or from the top.
+**Stair** draws a straight flight of steps that fills a box, like a cube:
+
+1. Click **Stair** in the **Create** tab.
+2. **Drag** its footprint: **Width** across the steps, **Depth** along them. The stair climbs away from the corner where you started the drag, toward the opposite side.
+3. Release, **move** the mouse to set the **Height**, and **click**.
+
+Its pivot is in the middle of its base, like the cube's. Its settings are in the Editable Primitive inspector:
+
+**Width**, **Depth** and **Height**
+:   The box the stair fills. **Height** is the whole rise, from the bottom to the top step.
+
+**Stairs Step Mode**, **Stairs Steps Count** and **Stairs Step Height**
+:   As for the [Spline Stair](#spline-stair): **Count** builds a set number of steps, **Height** rounds the height to steps of about **Stairs Step Height** and stretches or squeezes them to fit it. The read-only **Step Height**, **Step Count** and **Actual Step Height** below show what the steps got.
+
+**Stairs Add Bottom Cap**, **Stairs Add Back Cap**, **Stairs Add Left Cap**, **Stairs Add Right Cap**, **Stairs First Step Is Ground Level** and **Stairs Last Step Is Wall Only**
+:   As for the [Spline Stair](#spline-stair). With **Stairs First Step Is Ground Level** the first step lies on the ground, so the top step ends one step below **Height**.
+
+In the Scene view, its [handles](editable-meshes.md#scene-view-handles) change the width, depth and height, and the handle on the corner of the first step changes the steps: drag it up or down to set the height of the steps. With **Count** that sets how many steps fit in the stair's height; with **Height** it sets **Stairs Step Height**.
+
+## :wtk-create-spline-stair: Spline Stair
+
+**Spline Stair** builds a staircase along a spline. Select the object with the spline and click **Spline Stair**: the stairs mesh is added to the spline object and follows its first path. The spline traces the stairs from end to end, and its height is the height the stairs climb or descend; draw it either way, from the bottom or from the top.
 
 The knots split the spline into **flights** and **landings**:
 

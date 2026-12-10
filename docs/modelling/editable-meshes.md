@@ -49,7 +49,7 @@ See [UVs](uvs.md) for manual UV editing.
 
 ## :wtk-component-editable-primitive: Editable Primitives
 
-Primitives keep their parameters in an :wtk-component-editable-primitive: **Editable Primitive** component, next to the Editable Mesh. Its inspector shows the parameters of the primitive's **Kind**: sizes, segments, the vertex color, the UV offset, scale and rotation, and the spline settings of stairs, tubes, surfaces and [lofts](loft.md). Changing a value rebuilds the mesh right away: a typed value applies when you press ++enter++ or leave the field, and a slider applies while you drag it. Right-click the component and choose **Force Rebake** to rebuild it from its parameters on demand.
+Primitives keep their parameters in an :wtk-component-editable-primitive: **Editable Primitive** component, next to the Editable Mesh. Its inspector shows the parameters of the primitive's **Kind**: sizes, segments, the vertex color, the UV offset, scale and rotation, and the spline settings of spline stairs, tubes, surfaces and [lofts](loft.md). Changing a value rebuilds the mesh right away: a typed value applies when you press ++enter++ or leave the field, and a slider applies while you drag it. Right-click the component and choose **Force Rebake** to rebuild it from its parameters on demand.
 
 Cylinders, cones, spheres and tori also have a **Pivot**: **Base** puts the pivot on the base they stand on, **Center** in the middle of their height. Changing it in the inspector moves the pivot, not the primitive. Primitives drawn with [Create from Center](primitives.md#creation-options) start with **Center**.
 
@@ -57,7 +57,7 @@ While a mesh is controlled by its primitive, its vertices, edges and faces can't
 
 ### :wtk-primitive-handles: Scene view handles
 
-Select primitives with a transform tool (**Move**, **Rotate**, **Scale**, **Rect**, **Transform** or the **View** tool) while the :wtk-modelling: **Modelling** module is active in the World Toolkit window, and small cubes appear on them. Drag one to change a parameter right in the Scene view. Planes, cubes, circles, custom polygons, cylinders, cones, spheres, tori and arches have them; stairs, tubes, surfaces and lofts don't. They are hidden while you draw a new primitive and when the Scene view's gizmos are off.
+Select primitives with a transform tool (**Move**, **Rotate**, **Scale**, **Rect**, **Transform** or the **View** tool) while the :wtk-modelling: **Modelling** module is active in the World Toolkit window, and small cubes appear on them. Drag one to change a parameter right in the Scene view. Planes, cubes, circles, custom polygons, cylinders, cones, spheres, tori, arches and stairs have them; spline stairs, tubes, surfaces and lofts don't. They are hidden while you draw a new primitive and when the Scene view's gizmos are off.
 
 | Primitive | Handles |
 |---|---|
@@ -69,6 +69,7 @@ Select primitives with a transform tool (**Move**, **Rotate**, **Scale**, **Rect
 | **Sphere** | **Radius**, on the equator. |
 | **Torus** | **Outer Edge** and **Inner Edge**, each moving one edge of the ring while the other stays: they change **Radius** and **Thickness** together. The start and end of **Arc Degrees**. |
 | **Arch** | **Radius** on the opening, **Wall Margin** on the outer border, **Thickness** on the wall's face, and the start and end of **Arc Degrees** on the opening. |
+| **Stair** | **Width** on each side, **Depth** on the first step's riser and on the back, **Height** on the top step, and **Steps** (with **Count**) or **Step Height** (with **Height**) on the corner of the first step nearest you. That handle sits at the height the steps got: with **Count**, dragging it sets how many steps of about that height fit, and its field takes a number of steps. |
 
 With the **Pivot** in the **Center**, cylinders and cones have a **Height** handle under the bottom too.
 

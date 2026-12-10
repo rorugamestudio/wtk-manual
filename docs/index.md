@@ -91,8 +91,8 @@ World Toolkit is a set of world-building tools for Unity: model meshes in the Sc
 <tbody class="wtk-features-modelling" markdown>
 <tr markdown><th colspan="2" markdown>:wtk-modelling: [Modelling](modelling/index.md)</th></tr>
 <tr markdown><td markdown>:wtk-component-editable-mesh: [Editable Meshes](modelling/editable-meshes.md)</td><td>Edit any mesh in place as quads and polygons. Convert existing meshes, or keep their data in <code>.emesh</code> files.</td></tr>
-<tr markdown><td markdown>:wtk-create-cube: [Primitives](modelling/primitives.md)</td><td>Draw planes, cubes, circles, cylinders, cones, spheres, tori, arches and free-form shapes in the Scene view.</td></tr>
-<tr markdown><td markdown>:wtk-create-stairs: [Spline-based primitives](modelling/primitives.md#available-primitives)</td><td>Stairs, tubes and filled surfaces that rebuild when their spline changes.</td></tr>
+<tr markdown><td markdown>:wtk-create-cube: [Primitives](modelling/primitives.md)</td><td>Draw planes, cubes, circles, cylinders, cones, spheres, tori, arches, stairs and free-form shapes in the Scene view.</td></tr>
+<tr markdown><td markdown>:wtk-create-spline-stair: [Spline-based primitives](modelling/primitives.md#available-primitives)</td><td>Spline stairs, tubes and filled surfaces that rebuild when their spline changes.</td></tr>
 <tr markdown><td markdown>:wtk-select: [Selection](modelling/selection.md)</td><td>Vertex, edge and face modes, loops, rings, paths, grow and shrink, filters, hiding, X-Ray, Exploded Faces, Textureless and Face Orientation.</td></tr>
 <tr markdown><td markdown>:wtk-transform-options: [Transform](modelling/transform.md)</td><td>Pivot and orientation modes, proportional editing, typed values, and extrude while you drag.</td></tr>
 <tr markdown><td markdown>:wtk-modify-extrude: [Editing tools](modelling/editing-tools.md#tools-with-options)</td><td>Extrude, Inset, Bevel, Bridge, Merge, Knife, Slide and Subdivide, previewed before you apply them.</td></tr>

@@ -62,7 +62,7 @@ Many tools also show an options panel in the Scene view (for example **Extrude O
 
     ---
 
-    Draw cubes, cylinders, arches and other shapes in the Scene view, or build stairs, tubes and surfaces from splines.
+    Draw cubes, cylinders, arches, stairs and other shapes in the Scene view, or build stairs, tubes and surfaces along splines.
 
 -   :lucide-layers:{ .lg .middle } **[Loft](loft.md)**
 
