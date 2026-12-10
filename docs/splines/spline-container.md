@@ -128,7 +128,7 @@ The :wtk-selected-knots: **Selected Knots** panel says how many knots are select
 **Position** and **Rotation**
 :   The knots' position and rotation, relative to their Spline Container or, with **World Space** on, in the world. **R** resets the rotation to (0, 0, 0) in the same space.
 
-**Linear**, **Auto** and **Bezier**
+:wtk-knot-linear: **Linear**, :wtk-knot-auto: **Auto** and :wtk-knot-bezier: **Bezier**
 :   The knot type, see the table below. With a single **Bezier** knot selected, the **Bezier** list picks how its handles behave.
 
 **In** and **Out**
@@ -136,9 +136,9 @@ The :wtk-selected-knots: **Selected Knots** panel says how many knots are select
 
 | Type | Curve | Icon |
 |---|---|---|
-| **Linear** | Straight lines in and out of the knot, no handles. | A square. |
-| **Auto** | Smooth, with handles set automatically. | A circle. |
-| **Bezier** | Handles you control. Choose how they behave: **Mirrored** (both sides equal), **Broken** (independent) or **Continuous** (aligned, but different lengths). | A diamond. |
+| :wtk-knot-linear: **Linear** | Straight lines in and out of the knot, no handles. | A square. |
+| :wtk-knot-auto: **Auto** | Smooth, with handles set automatically. | A circle. |
+| :wtk-knot-bezier: **Bezier** | Handles you control. Choose how they behave: **Mirrored** (both sides equal), **Broken** (independent) or **Continuous** (aligned, but different lengths). | A diamond. |
 
 ### :lucide-menu: Knot menu
 

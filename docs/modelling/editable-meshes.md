@@ -55,6 +55,31 @@ Cylinders, cones, spheres and tori also have a **Pivot**: **Base** puts the pivo
 
 While a mesh is controlled by its primitive, its vertices, edges and faces can't be edited directly. Click **Make Editable** at the top of the **Topology** tab to turn it into a regular Editable Mesh and edit the topology. After that, the primitive parameters are gone.
 
+### :wtk-primitive-handles: Scene view handles
+
+Select primitives with a transform tool (**Move**, **Rotate**, **Scale**, **Rect**, **Transform** or the **View** tool) while the :wtk-modelling: **Modelling** module is active in the World Toolkit window, and small cubes appear on them. Drag one to change a parameter right in the Scene view. Planes, cubes, circles, custom polygons, cylinders, cones, spheres, tori and arches have them; stairs, tubes, surfaces and lofts don't. They are hidden while you draw a new primitive and when the Scene view's gizmos are off.
+
+| Primitive | Handles |
+|---|---|
+| **Plane** | **Width** and **Depth**, one on each side. |
+| **Cube** | **Width** and **Depth** on each side, **Height** on top. The base has none: the pivot and the **Move** handle are there. |
+| **Circle**, **Custom Polygon** | **Radius**, on the corner nearest you. |
+| **Cylinder** | **Radius** on its side, **Inner Radius** and **Height** on the top cap, and the start and end of **Arc Degrees** on the top rim. |
+| **Cone** | **Radius** on the base, **Height** at the tip. |
+| **Sphere** | **Radius**, on the equator. |
+| **Torus** | **Outer Edge** and **Inner Edge**, each moving one edge of the ring while the other stays: they change **Radius** and **Thickness** together. The start and end of **Arc Degrees**. |
+| **Arch** | **Radius** on the opening, **Wall Margin** on the outer border, **Thickness** on the wall's face, and the start and end of **Arc Degrees** on the opening. |
+
+With the **Pivot** in the **Center**, cylinders and cones have a **Height** handle under the bottom too.
+
+- Hovering a handle makes it grow and shows what it changes, with the current value: *Width 2.00 m*, *Arc Start 45°*. The value follows as you drag.
+- Dragging a size keeps the opposite side where it is: the object moves to make up for it. Hold ++alt++ once the drag has started to change both sides evenly, around the middle. A radius, an inner radius and the wall margin grow around the center.
+- ++esc++ cancels the drag. Each drag is one undo step.
+- **Double-click** a handle to type its value: a field opens on it. ++enter++, or clicking elsewhere, applies the value as one undo step; ++esc++ closes the field without changing anything. A typed size also keeps the opposite side where it is.
+- With **Use snapping outside Edit Mode** on in the [snapping](transform.md#snapping) options, the handles snap while snapping is on, or while you hold ++v++. The side you drag lands on the snap targets of the modes you chose, on other objects: the primitive you are changing isn't a target. With **Grid** or **Increment**, sizes go in steps of the **Grid Size**, and the ends of an arc turn in steps of the Scene view's rotation increment.
+
+The :wtk-primitive-handles: **Primitive Handles** overlay shows in the Scene view while primitives that have handles are selected. Turn off its **Show Handles** to hide them.
+
 ## :lucide-layers-3: Modifiers
 
 Modifiers build on an Editable Mesh without changing its faces, the way a thickness or a shell would be added in a 3D package. Add **Add Component > World Toolkit > Modelling > Editable Mesh Modifiers** to the object: it holds a stack of modifiers, each working on the result of the ones above it. The object renders and collides with the result, while the Editable Mesh keeps its own faces. You go on editing those in the Scene view, and the result is drawn live around them.
