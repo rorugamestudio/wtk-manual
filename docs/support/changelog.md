@@ -29,6 +29,7 @@ What changed in each World Toolkit release, newest first.
 
 ### :lucide-bug: Bug fixes
 
+- **Merge on Contact** opens the passage through a surface the extruded faces aren't parallel to, such as a sloped wall extruded into an upright one: their corners carry on along the extrusion until they reach the surface. The extrusion used to stop where its first corner touched, without merging. See [Extrude](../modelling/editing-tools.md#extrude)
 - A ruler tool and spline creation (:wtk-new-splines: **Create Splines**, freeform drawing and shapes) no longer run at the same time: turning one on turns the other off, and a spline being drawn is finished. See [Drawing rulers](../more/rulers.md#drawing-rulers)
 - Each mode keeps its own pivot. Leaving modelling puts Unity's **Center**/**Pivot** and **Global**/**Local** back to what you had for GameObjects, where they used to stay as modelling had last set them. The **Topology** and **UV** tabs each have their own **Custom Origin** and **Custom Orient**: setting one in a tab no longer moves the other's. See [Pivot and orientation](../modelling/transform.md#pivot-and-orientation)
 - **Strip U**, **Strip V**, **Path U** and **Path V** lay the strip out upright: on a wall, U runs from left to right and V up (**Strip U**). Which end of the strip came first in the mesh used to decide it, so some strips came out turned half a turn, with U running right to left, V down and the texture upside down. See [Layout tools](../modelling/uvs.md#layout-tools)

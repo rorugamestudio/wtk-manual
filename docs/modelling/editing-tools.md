@@ -32,7 +32,7 @@ Pulls the selected faces or edges out to create new geometry.
 :   Keeps the original faces, flipped, as an inner cap. Useful to give thickness to an open surface.
 
 **Merge on Contact**
-:   On by default. Stops the extrusion at the first surface of the same mesh it reaches and merges with it: the covered part of that surface is removed and the edges are welded, opening a passage. Useful for windows and doors through walls.
+:   On by default. Stops the extrusion at the first surface of the same mesh it reaches and merges with it: the covered part of that surface is removed and the edges are welded, opening a passage. Useful for windows and doors through walls. When the extruded faces aren't parallel to that surface, such as an opening in a sloped wall pushed into an upright one, their corners carry on along the extrusion until they all reach it, so the passage opens along the surface. This happens only when they land entirely on one flat face; otherwise the extrusion stops where it first touches.
 
 **Hard Edge Angle**
 :   Edges created by the extrusion are marked hard (sharp shading) when the angle between their faces reaches this value. Flatter edges stay smooth.
