@@ -42,6 +42,8 @@ You can change the snapping in the middle of a ruler: ++shift+v++ turns it on or
 
 ++esc++ drops the ruler being drawn, and with none, stops drawing. Otherwise the tool stays on for the next ruler. New rulers go to the group picked in [Ruler Groups](#ruler-groups); with no group yet, the first ruler makes one named **Rulers**.
 
+A ruler tool and spline creation don't run at the same time. Turning on a ruler tool turns off :wtk-new-splines: **Create Splines**, [freeform drawing and shapes](../splines/spline-container.md#freeform-drawing), and the spline being drawn is finished. Turning any of them on turns the ruler tool off.
+
 ## :lucide-ruler-dimension-line: Measurements
 
 The ruler under the pointer shows its measurements, also when you aren't editing rulers: **L:** a line's length, **R:** a circle's or an arc's radius, **W:** and **D:** a grid's width and depth, and **A:** a line's or a grid's angle or an arc's turn. On an infinite line the label follows the pointer. A group's **Size** and **Angle** options show them on every ruler all the time.
