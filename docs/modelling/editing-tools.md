@@ -61,6 +61,9 @@ Creates a smaller copy of the selected faces inside them, for panels, windows an
 **Distance**
 :   How far inward the new edges are.
 
+**Auto Merge**
+:   On by default. When the inset is deeper than a face or region is narrow, its new edges run into each other. With **Auto Merge**, corners that meet merge into one vertex where they meet and carry on together, so the inset never crosses or folds over itself; a larger distance keeps shrinking what is left until it closes up into a point or a line, where the border faces meet and no inset face is left. In **Region** mode, the inner vertices the new edges reach are carried along with them, and faces they sweep away entirely are removed. Faces where nothing meets get the usual inset, and so do faces with holes and regions too bent to lie roughly flat (faces turned more than about 25° from the region's average direction). Turn it off to keep every new edge at the full distance, even where they cross.
+
 ### :wtk-modify-bevel: Bevel
 
 Rounds or cuts the selected edges or vertices.
