@@ -9,6 +9,8 @@ Move, rotate and scale the selected components with Unity's regular **Move**, **
 !!! tip "Extrude while you drag"
     In edge or face mode, hold ++shift++ when you start dragging a **Move**, **Rotate** or **Scale** handle: the selection is extruded first, and the new geometry follows the handle. Extrude and transform are a single undo step, and the **Move** tool shows the extruded distance in the Scene view.
 
+    In vertex mode, ++shift++ sprouts the selected vertices instead: each one leaves a copy that the handle moves, joined into the mesh wherever it lands, live as you drag. Inside the mesh the faces around the copy are rebuilt as [Rewire](#transform-options) does, so it joins the vertices nearest to it; past the border it takes the border along. A copy that lands nowhere is dropped when you release the mouse.
+
 ## :lucide-ruler: Transform preview
 
 While you drag the handle of the selected vertices, edges or faces, the Scene view shows how far it has gone since the drag started, with a ruler like the one of a ++shift++-extrude. It's the value the selection gets, snapping and **Lock on axis** included, and it goes away when you release the mouse.
@@ -93,6 +95,9 @@ You can also press ++d++ in the Scene view to edit the pivot, starting from wher
 
 **Preserve UVs**
 :   On by default. Keeps the texture in place on the faces around the components you move, rotate, scale or [slide](editing-tools.md#slide), so they glide over it instead of stretching it. A UV island that moves as a whole, such as a detached part or a face with its own island, keeps its UVs: its texture travels with it. Faces belong to one island where their UVs continue across the edge they share; faces that only overlap in the texture, like the sides of a crate that each use all of it, keep their textures separately. Only meshes with manual UVs change; [automatic UVs](uvs.md#automatic-uvs) follow the geometry by themselves. It also applies to **Numeric Transform**, repeats and **Drop to Ground**. A vertex pulled straight off the surface keeps its UVs. It applies to [extrusions](editing-tools.md#extrude) too, with the tool or with ++shift++ and a handle: the extruded faces keep their texture, and each new side face continues the texture of the face beside it, at the same scale and without a seam. A side on an open border continues the extruded face, and a side grown from an edge continues that edge's face.
+
+**Rewire**
+:   Off by default. In vertex mode, when a vertex you move goes past an edge and a face around it folds over, the faces around the vertex are rebuilt over where it is now: it joins the vertices nearest to it, with triangles paired into quads where they make good ones. Only the faces that need it change; until a face folds, the mesh keeps its faces. The border of the mesh stays: a vertex on the border keeps its border edges. The faces are rebuilt from the ones the drag started with, so dragging the vertex back brings them back, and the drag stays a single undo step. It works with **Move**, **Rotate**, **Scale**, the [Rect tool](#rect-tool) and [Proportional Transform](#transform-options). The new faces take the material, shading, UVs and colors of the faces they lie over, and with **Preserve UVs** on the texture stays in place. Faces next to a hidden face stay as they are, and [Smart Surfaces](smart-surfaces.md) don't rewire: they join their points by themselves. While it's on, the Scene view shows *Rewire* at the top right of the transform handle in vertex mode.
 
 **Lock on axis**
 :   Restricts the transform to the chosen axes.
