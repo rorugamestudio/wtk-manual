@@ -83,6 +83,9 @@ Turn on **Freehand** in the **Create Mesh Options** panel to draw it in one stro
 **Simplification**
 :   On release, points closer than this to the line through their neighbours are removed, so straight stretches keep only their ends. 0 keeps every captured point.
 
+**Snap Following Points to Surface**
+:   Places every point after the first on the surface under the cursor, clicked or drawn freehand, to draw a separate mesh over other objects. Where there is no surface under the cursor, the points stay on the plane started by the first point. Turn on **Snap First Point to Surface** too to start on the surface.
+
 ## :lucide-sliders-horizontal: Creation options
 
 **Plane**, **Orient**, **Orient to First Step** and **Create from Center** are in the **Create Mesh Options** panel. **Snap First Point to Surface** is there too, and under **Create Options** in the **Create** tab, next to **Material** and **Vertex Color**.
