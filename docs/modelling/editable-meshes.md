@@ -143,6 +143,8 @@ An Editable Mesh stores its data in the component, inside the scene, unless it h
 
 To create an object from an `.emesh` asset, right-click the asset in the Project window and choose **Create EditableMesh From .emesh**.
 
+Selecting an `.emesh` asset shows its mesh in the **Mesh Preview** at the bottom of the inspector: drag to orbit, middle-drag to pan, scroll to zoom and press ++f++ to frame it. **Iso** switches to an orthographic camera and **Grid** shows the floor grid. The bottom-left corner gives the mesh's size along **X**, **Y** and **Z** in meters, each letter in its axis color.
+
 To move the data of every mesh in a scene out of the scene file automatically, see [Scene Meshes](settings.md#scene-meshes) in the Modelling settings.
 
 ### :lucide-package: Prefabs

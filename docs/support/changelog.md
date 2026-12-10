@@ -23,6 +23,7 @@ What changed in each World Toolkit release, newest first.
 - **UV Projection** has a **World Space** toggle for **Planar** and **Box**, on by default: the projection uses world positions, so the texture keeps its size and lines up across objects whatever their position, rotation and scale. Turn it off to project in the object's own space, as before. See [Projection](../modelling/uvs.md#projection)
 - The **UV** tab's **Modify** section opens with a **Tweak UV Islands** card holding **Sew** and **Cut**, then **Join Faces** and **Extract**, and ends with the **Pack UV Islands** card. See [Seams and islands](../modelling/uvs.md#seams-and-islands)
 - In the **UV** tab, the **Auto Open UV View** toggle is now **Auto Open**, to the right of **Open UV View**. The Modelling settings keep it as **Auto Open UV View**. See [The UV View](../modelling/uvs.md#the-uv-view)
+- The **Mesh Preview** of an `.emesh` asset in the inspector shows the mesh's size along **X**, **Y** and **Z** in meters in its bottom-left corner, each letter in its axis color. See [Mesh data and .emesh files](../modelling/editable-meshes.md#mesh-data-and-emesh-files)
 
 ### :wtk-roads: Roads
 
