@@ -9,7 +9,9 @@ Move, rotate and scale the selected components with Unity's regular **Move**, **
 !!! tip "Extrude while you drag"
     In edge or face mode, hold ++shift++ when you start dragging a **Move**, **Rotate** or **Scale** handle: the selection is extruded first, and the new geometry follows the handle. Extrude and transform are a single undo step, and the **Move** tool shows the extruded distance in the Scene view.
 
-    In vertex mode, ++shift++ sprouts the selected vertices instead: each one leaves a copy that the handle moves, joined into the mesh wherever it lands, live as you drag. Inside the mesh the faces around the copy are rebuilt as [Rewire](#transform-options) does, so it joins the vertices nearest to it; past the border it takes the border along. A copy that lands nowhere is dropped when you release the mouse.
+    In vertex mode, hold ++ctrl+shift++ (++cmd+shift++ on macOS) instead to sprout the selected vertices: each one leaves a copy that the handle moves, joined into the mesh wherever it lands, live as you drag. Inside the mesh the faces around the copy are rebuilt as [Rewire](#transform-options) does, so it joins the vertices nearest to it; past the border it takes the border along. A copy that lands nowhere is dropped when you release the mouse. ++shift++ alone moves the vertices without sprouting them.
+
+    The keys only count when the drag starts. Once the handle moves you can let go of ++ctrl++ to drag freely: while you hold it, Unity's incremental snapping moves the copies in steps.
 
 ## :lucide-ruler: Transform preview
 
