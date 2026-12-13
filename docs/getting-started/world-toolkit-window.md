@@ -19,7 +19,7 @@ The bar at the top of the window switches between modules:
 | :wtk-more: [More](../more/index.md) | Splines, spawners and other extra tools. |
 
 !!! info "One module at a time"
-    The active module decides what you can click and edit in the Scene view: switching to **Roads** lets you work on road splines, switching to **Terrain** lets you work on stamps, and so on. Closing the window turns all module tools off.
+    The active module decides what you can click and edit in the Scene view: switching to **Roads** lets you work on road splines, switching to **Terrain** lets you work on stamps, and so on. Closing the window turns all module tools off. Maximizing another view (++shift+space++) hides the window without closing it: the active module's tools and the Scene view's gradient background, grid coordinates and world origin lines stay on until you restore the view.
 
 The window remembers the last module you used while the editor stays open. Its collapsible sections remember whether you left them open or closed, even after you restart the editor.
 
